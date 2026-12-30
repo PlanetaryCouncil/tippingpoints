@@ -1,0 +1,2481 @@
+{
+  "version": 1,
+  "language": "en",
+  "coordinates": "WGS 84. Locations are examples. Current paths use longitude, latitude.",
+  "interpretation": "Related IDs are editorial cross-links, not predicted cascades. Confidence concerns tipping mechanisms at the stated scale. Inventories overlap.",
+  "sources": [
+    {
+      "id": "source-1",
+      "title": "NASA · Soot and snow",
+      "url": "https://science.nasa.gov/svs/ice-albedo-black-soot-and-snow/"
+    },
+    {
+      "id": "source-2",
+      "title": "NASA · Methane matters",
+      "url": "https://science.nasa.gov/earth/climate-change/greenhouse-gases/methane-matters/"
+    },
+    {
+      "id": "source-3",
+      "title": "National Oceanography Centre · AMOC",
+      "url": "https://www.noc.ac.uk/discover-the-ocean/oceans-explained/the-atlantic-meridional-overturning-circulation"
+    },
+    {
+      "id": "source-4",
+      "title": "Gatti et al. · Amazon carbon balance",
+      "url": "https://www.nature.com/articles/s41586-021-03629-6"
+    },
+    {
+      "id": "source-5",
+      "title": "Flores et al. · Amazon transitions",
+      "url": "https://www.nature.com/articles/s41586-023-06970-0"
+    },
+    {
+      "id": "source-6",
+      "title": "Kurz et al. · Pine beetles and carbon",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18432244/"
+    },
+    {
+      "id": "source-7",
+      "title": "Stockholm Resilience Centre · Boundaries",
+      "url": "https://www.stockholmresilience.org/planetary-boundaries"
+    },
+    {
+      "id": "source-8",
+      "title": "NASA · Glacial ice loss",
+      "url": "https://www.nasa.gov/science-research/earth-science/the-anatomy-of-glacial-ice-loss/"
+    },
+    {
+      "id": "source-9",
+      "title": "Congo Basin climate",
+      "url": "https://link.springer.com/rwe/10.1007/978-3-032-02023-9_3-1"
+    },
+    {
+      "id": "source-10",
+      "title": "Peatland carbon loss",
+      "url": "https://www.nature.com/articles/s41467-026-72890-y"
+    },
+    {
+      "id": "source-11",
+      "title": "Ocean circulation tipping points",
+      "url": "https://esd.copernicus.org/articles/16/1611/2025/"
+    },
+    {
+      "id": "source-12",
+      "title": "Ripple et al. (2023) · Table 1",
+      "url": "https://scientistswarning.forestry.oregonstate.edu/sites/default/files/feedbacks.pdf#page=3"
+    },
+    {
+      "id": "source-13",
+      "title": "Global Tipping Points Report 2025 · Fig. 2.2.1 & Table 2.2.1",
+      "url": "https://www.globallandscapesforum.org/wp-content/uploads/2025/10/GTP-2025-FULL-REPORT-FINAL-V6-161025.pdf#page=110"
+    },
+    {
+      "id": "source-14",
+      "title": "Oceanography · Atlantic and Arctic circulation, Fig. 1",
+      "url": "https://tos.org/oceanography/article/interactions-between-the-arctic-mediterranean-and-the-atlantic-meridional-overturning-circulation-a-review"
+    },
+    {
+      "id": "source-15",
+      "title": "Further reading · Climate change feedbacks",
+      "url": "https://en.wikipedia.org/wiki/Climate_change_feedbacks"
+    }
+  ],
+  "entries": [
+    {
+      "id": "feedback-1",
+      "name": "Sea ice loss",
+      "lat": 80,
+      "lon": 40,
+      "description": "Melting sea ice exposes darker water. The ocean absorbs more sunlight, which promotes further melting.",
+      "category": "Amplifying",
+      "group": "Ice and snow",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 3",
+      "confidence": null,
+      "related": [
+        "tipping-5",
+        "tipping-9",
+        "tipping-15"
+      ]
+    },
+    {
+      "id": "feedback-2",
+      "name": "Glacier and ice sheet melting",
+      "lat": 68,
+      "lon": -48,
+      "description": "When bright ice retreats, darker rock or water absorbs more solar energy. The added heat favours further melting.",
+      "category": "Amplifying",
+      "group": "Ice and snow",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 4",
+      "confidence": null,
+      "related": [
+        "tipping-1",
+        "tipping-2",
+        "tipping-3",
+        "tipping-4",
+        "tipping-6"
+      ]
+    },
+    {
+      "id": "feedback-3",
+      "name": "Declining snow cover",
+      "lat": 62,
+      "lon": 95,
+      "description": "Earlier spring melt exposes darker ground. It warms faster in sunlight and hastens the disappearance of remaining snow.",
+      "category": "Amplifying",
+      "group": "Ice and snow",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 6",
+      "confidence": null,
+      "related": [
+        "tipping-5",
+        "tipping-6",
+        "tipping-13",
+        "tipping-15"
+      ]
+    },
+    {
+      "id": "feedback-4",
+      "name": "Ice sheet elevation loss",
+      "lat": 74,
+      "lon": -40,
+      "description": "A thinning ice sheet has a lower surface. Air is usually warmer at lower elevations, so the surface can melt faster.",
+      "category": "Amplifying",
+      "group": "Ice and snow",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 15",
+      "confidence": null,
+      "related": [
+        "tipping-1",
+        "tipping-2",
+        "tipping-3",
+        "tipping-4",
+        "tipping-6"
+      ]
+    },
+    {
+      "id": "feedback-5",
+      "name": "Increasing Antarctic rainfall",
+      "lat": -66,
+      "lon": -64,
+      "description": "As air warms, precipitation can shift from snow to rain. Rain can accelerate snowmelt and expose a darker surface. The effect varies across Antarctica.",
+      "category": "Amplifying",
+      "group": "Ice and snow",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 16",
+      "confidence": null,
+      "related": [
+        "tipping-2",
+        "tipping-3",
+        "tipping-4"
+      ]
+    },
+    {
+      "id": "feedback-6",
+      "name": "Coastal submergence",
+      "lat": 22,
+      "lon": 90,
+      "description": "Rising seas can replace reflective coastal land with darker water. Where this happens, extra sunlight is absorbed. The global effect may be small.",
+      "category": "Amplifying",
+      "group": "Ice and snow",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 5",
+      "confidence": null,
+      "related": [
+        "tipping-20",
+        "tipping-25"
+      ]
+    },
+    {
+      "id": "feedback-7",
+      "name": "Atmospheric water vapour",
+      "lat": 0,
+      "lon": -150,
+      "description": "Warmer air can hold more moisture. At roughly constant relative humidity, extra water vapour traps more outgoing infrared radiation.",
+      "category": "Amplifying",
+      "group": "Atmosphere",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 2",
+      "confidence": null,
+      "related": [
+        "tipping-10",
+        "tipping-11"
+      ]
+    },
+    {
+      "id": "feedback-8",
+      "name": "Cloud cover and properties",
+      "lat": -18,
+      "lon": -88,
+      "description": "Clouds reflect sunlight and trap heat. Loss of low clouds or higher cloud tops can amplify warming. Individual cloud types can have opposite effects.",
+      "category": "Amplifying",
+      "group": "Atmosphere",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 7",
+      "confidence": null,
+      "related": [
+        "tipping-7",
+        "tipping-9",
+        "tipping-10"
+      ]
+    },
+    {
+      "id": "feedback-9",
+      "name": "Ocean stratification",
+      "lat": 27,
+      "lon": -44,
+      "description": "A lighter surface layer can reduce exchange with deeper water. Less carbon moves down and fewer nutrients move up, potentially weakening carbon uptake.",
+      "category": "Amplifying",
+      "group": "Oceans",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 10",
+      "confidence": null,
+      "related": [
+        "tipping-7",
+        "tipping-8",
+        "tipping-9",
+        "tipping-24"
+      ]
+    },
+    {
+      "id": "feedback-10",
+      "name": "Reduced ocean CO₂ absorption",
+      "lat": -40,
+      "lon": 50,
+      "description": "Warmer water dissolves less CO₂. Compared with a cooler ocean, more carbon remains in the air and adds warming.",
+      "category": "Amplifying",
+      "group": "Oceans",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 12",
+      "confidence": null,
+      "related": [
+        "tipping-7",
+        "tipping-9",
+        "tipping-19"
+      ]
+    },
+    {
+      "id": "feedback-11",
+      "name": "Methane hydrate destabilisation",
+      "lat": 76,
+      "lon": 10,
+      "description": "Long-term seabed warming can destabilise frozen methane deposits. Most released gas may be consumed in sediments or water before reaching the air. Atmospheric effects are uncertain.",
+      "category": "Amplifying",
+      "group": "Oceans",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 13",
+      "confidence": null,
+      "related": [
+        "tipping-5"
+      ]
+    },
+    {
+      "id": "feedback-12",
+      "name": "Phytoplankton respiration",
+      "lat": 44,
+      "lon": -27,
+      "description": "Higher temperatures can raise plankton respiration. More carbon returns to dissolved CO₂, potentially reducing ocean storage and leaving more CO₂ in the air.",
+      "category": "Amplifying",
+      "group": "Oceans",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 39",
+      "confidence": null,
+      "related": [
+        "tipping-9",
+        "tipping-24"
+      ]
+    },
+    {
+      "id": "feedback-13",
+      "name": "Coastal carbon storage loss",
+      "lat": -2,
+      "lon": 104,
+      "description": "Heat and rising seas can damage vegetated coasts. Losing plants and disturbing carbon-rich sediment can release CO₂ and reduce future storage.",
+      "category": "Amplifying",
+      "group": "Oceans",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 38",
+      "confidence": null,
+      "related": [
+        "tipping-20",
+        "tipping-21",
+        "tipping-22",
+        "tipping-25"
+      ]
+    },
+    {
+      "id": "feedback-14",
+      "name": "Permafrost thaw",
+      "lat": 68,
+      "lon": -135,
+      "description": "Thawed organic matter feeds microbes. Oxygen-rich soil tends to release CO₂, while flooded ground can also release methane. Both gases add warming.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 31",
+      "confidence": null,
+      "related": [
+        "tipping-5",
+        "tipping-15",
+        "tipping-18"
+      ]
+    },
+    {
+      "id": "feedback-15",
+      "name": "Peatland drying and burning",
+      "lat": -1,
+      "lon": 113,
+      "description": "Drying exposes peat to oxygen and fire. Carbon accumulated over centuries can escape rapidly as CO₂, adding to heat stress.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 21",
+      "confidence": null,
+      "related": [
+        "tipping-11",
+        "tipping-18"
+      ]
+    },
+    {
+      "id": "feedback-16",
+      "name": "Wetland methane emissions",
+      "lat": -16,
+      "lon": -57,
+      "description": "Where warming and rainfall expand waterlogged areas, microbes can produce more methane. Carbon stored by wetland plants offsets some of this effect.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 22",
+      "confidence": null,
+      "related": [
+        "tipping-15",
+        "tipping-18",
+        "tipping-25"
+      ]
+    },
+    {
+      "id": "feedback-17",
+      "name": "Freshwater methane emissions",
+      "lat": 58,
+      "lon": 25,
+      "description": "Warmer lakes can grow more aquatic plants. Decay in oxygen-poor sediment produces methane that can bubble into the atmosphere.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 23",
+      "confidence": null,
+      "related": [
+        "tipping-23"
+      ]
+    },
+    {
+      "id": "feedback-18",
+      "name": "Forest dieback",
+      "lat": -5,
+      "lon": -61,
+      "description": "Drought and heat kill trees. Dead wood releases carbon and fewer trees absorb CO₂. A thinner canopy can also mean less rain downwind.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 24",
+      "confidence": null,
+      "related": [
+        "tipping-11",
+        "tipping-12",
+        "tipping-13",
+        "tipping-14"
+      ]
+    },
+    {
+      "id": "feedback-19",
+      "name": "Arctic vegetation expansion",
+      "lat": 69,
+      "lon": 42,
+      "description": "Taller shrubs and trees hide bright snow. The darker landscape absorbs more sunlight, promoting further warming despite carbon uptake by plants.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 25",
+      "confidence": null,
+      "related": [
+        "tipping-13",
+        "tipping-15"
+      ]
+    },
+    {
+      "id": "feedback-20",
+      "name": "Insect outbreaks and forest damage",
+      "lat": 53,
+      "lon": -124,
+      "description": "Mild winters can help beetles survive. Tree mortality slows carbon uptake and decay releases CO₂. Host availability limits how far outbreaks spread.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 26",
+      "confidence": null,
+      "related": [
+        "tipping-13",
+        "tipping-14"
+      ]
+    },
+    {
+      "id": "feedback-21",
+      "name": "Increasing wildfires",
+      "lat": 54,
+      "lon": -105,
+      "description": "Heat and drought can dry fuels. Fires release CO₂ and soot can darken snow far downwind. Regrowth and bright smoke particles alter the net effect.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 27",
+      "confidence": null,
+      "related": [
+        "tipping-11",
+        "tipping-12",
+        "tipping-13",
+        "tipping-14",
+        "tipping-16",
+        "tipping-18"
+      ]
+    },
+    {
+      "id": "feedback-22",
+      "name": "Soil carbon loss",
+      "lat": 50,
+      "lon": 31,
+      "description": "Warming can accelerate the loss of stored soil organic matter. When carbon inputs fall behind decomposition, extra CO₂ accumulates in the air.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 29",
+      "confidence": null,
+      "related": [
+        "tipping-5",
+        "tipping-13",
+        "tipping-15",
+        "tipping-16",
+        "tipping-17",
+        "tipping-18"
+      ]
+    },
+    {
+      "id": "feedback-23",
+      "name": "Soil nitrous oxide emissions",
+      "lat": 42,
+      "lon": -94,
+      "description": "Heat and changes in soil moisture can increase microbial nitrogen processing. Where nitrogen is available, more nitrous oxide can escape and trap heat.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 30",
+      "confidence": null,
+      "related": [
+        "tipping-15",
+        "tipping-16",
+        "tipping-18"
+      ]
+    },
+    {
+      "id": "feedback-24",
+      "name": "Soil and plant evaporation",
+      "lat": -12,
+      "lon": -53,
+      "description": "Drought closes leaf pores and limits evaporation. Less heat goes into evaporating water, leaving more energy to warm the land and intensify drying.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 32",
+      "confidence": null,
+      "related": [
+        "tipping-10",
+        "tipping-11",
+        "tipping-12",
+        "tipping-14",
+        "tipping-16",
+        "tipping-17"
+      ]
+    },
+    {
+      "id": "feedback-25",
+      "name": "Microbial respiration",
+      "lat": 64,
+      "lon": 125,
+      "description": "Warming can speed microbial decomposition. More CO₂ or methane escapes, depending on oxygen supply. The response can weaken as available food runs out.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 33",
+      "confidence": null,
+      "related": [
+        "tipping-5",
+        "tipping-18",
+        "tipping-23"
+      ]
+    },
+    {
+      "id": "feedback-26",
+      "name": "Plant heat and drought stress",
+      "lat": -20,
+      "lon": 132,
+      "description": "Hot, dry air increases water demand. Plants close their pores, take up less CO₂ and may die, weakening the land carbon sink.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 34",
+      "confidence": null,
+      "related": [
+        "tipping-11",
+        "tipping-12",
+        "tipping-13",
+        "tipping-14",
+        "tipping-16",
+        "tipping-17"
+      ]
+    },
+    {
+      "id": "feedback-27",
+      "name": "Desertification",
+      "lat": 15,
+      "lon": 20,
+      "description": "Loss of vegetation under drought reduces carbon uptake and soil protection. Brighter bare ground may partly offset the warming effect.",
+      "category": "Amplifying",
+      "group": "Land and ecosystems",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 35",
+      "confidence": null,
+      "related": [
+        "tipping-10",
+        "tipping-16",
+        "tipping-17"
+      ]
+    },
+    {
+      "id": "feedback-28",
+      "name": "Heat radiation into space",
+      "lat": 0,
+      "lon": 0,
+      "description": "A warmer Earth emits more infrared energy to space. This Planck response opposes warming wherever it originates.",
+      "category": "Stabilising",
+      "group": "Stabilising",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 1",
+      "confidence": null,
+      "related": [
+        "tipping-1",
+        "tipping-7",
+        "tipping-19"
+      ]
+    },
+    {
+      "id": "feedback-29",
+      "name": "Temperature change with altitude",
+      "lat": 0,
+      "lon": 155,
+      "description": "In the tropics, warming can be greater high in the troposphere than at the surface. More heat escapes to space. The global lapse-rate effect is stabilising, though polar regions can differ.",
+      "category": "Stabilising",
+      "group": "Stabilising",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 14",
+      "confidence": null,
+      "related": [
+        "tipping-10",
+        "tipping-15"
+      ]
+    },
+    {
+      "id": "feedback-30",
+      "name": "Faster regrowth of thin sea ice",
+      "lat": 82,
+      "lon": -120,
+      "description": "Thin ice insulates less effectively. In winter, heat escapes more easily from the ocean and new ice forms faster, partly replacing lost thickness.",
+      "category": "Stabilising",
+      "group": "Stabilising",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 17",
+      "confidence": null,
+      "related": [
+        "tipping-8",
+        "tipping-9",
+        "tipping-15"
+      ]
+    },
+    {
+      "id": "feedback-31",
+      "name": "Chemical weathering of rocks",
+      "lat": 28,
+      "lon": 85,
+      "description": "Over geological time, warmth and rain can speed reactions between CO₂ and silicate rocks. Carbon is eventually stored in marine sediments. This is too slow to offset modern emissions.",
+      "category": "Stabilising",
+      "group": "Stabilising",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 20",
+      "confidence": null,
+      "related": [
+        "tipping-6"
+      ]
+    },
+    {
+      "id": "feedback-32",
+      "name": "Airborne compounds from plants",
+      "lat": 61,
+      "lon": 25,
+      "description": "Some plant vapours form tiny particles that scatter sunlight or brighten clouds. This cooling pathway competes with changes in ozone and methane chemistry.",
+      "category": "Stabilising",
+      "group": "Stabilising",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 28",
+      "confidence": null,
+      "related": [
+        "tipping-11",
+        "tipping-13",
+        "tipping-14"
+      ]
+    },
+    {
+      "id": "feedback-33",
+      "name": "Sahara and Sahel greening",
+      "lat": 16,
+      "lon": -3,
+      "description": "Where rainfall increases, vegetation can expand and store more carbon. Darker land absorbs more sunlight, so the local temperature response can differ.",
+      "category": "Stabilising",
+      "group": "Stabilising",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 36",
+      "confidence": null,
+      "related": [
+        "tipping-10",
+        "tipping-16",
+        "tipping-17"
+      ]
+    },
+    {
+      "id": "feedback-34",
+      "name": "CO₂ fertilisation",
+      "lat": -2,
+      "lon": 21,
+      "description": "More CO₂ can boost photosynthesis, removing some added carbon from the air. Water, nutrients, heat and fire constrain how long the benefit lasts.",
+      "category": "Stabilising",
+      "group": "Stabilising",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 37",
+      "confidence": null,
+      "related": [
+        "tipping-11",
+        "tipping-12",
+        "tipping-13",
+        "tipping-14",
+        "tipping-16"
+      ]
+    },
+    {
+      "id": "feedback-35",
+      "name": "Atmospheric dust",
+      "lat": 23,
+      "lon": 5,
+      "description": "Changing winds and soil cover alter dust emissions. Dust scatters and absorbs radiation, affects clouds and supplies nutrients to the ocean. These effects compete.",
+      "category": "Uncertain",
+      "group": "Uncertain",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 8",
+      "confidence": null,
+      "related": [
+        "tipping-10",
+        "tipping-17"
+      ]
+    },
+    {
+      "id": "feedback-36",
+      "name": "Other airborne particles",
+      "lat": 1,
+      "lon": 117,
+      "description": "Smoke and other particles can scatter sunlight, absorb heat or change cloud brightness. Particle type, height and the surface below determine the balance.",
+      "category": "Uncertain",
+      "group": "Uncertain",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 9",
+      "confidence": null,
+      "related": [
+        "tipping-10",
+        "tipping-13",
+        "tipping-18"
+      ]
+    },
+    {
+      "id": "feedback-37",
+      "name": "Ocean circulation changes",
+      "lat": 50.8,
+      "lon": -35,
+      "description": "Warming and freshening alter water density. Currents redistribute heat and carbon, potentially cooling some regions while others warm. The global feedback sign is uncertain.",
+      "category": "Uncertain",
+      "group": "Uncertain",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 11",
+      "confidence": null,
+      "related": [
+        "tipping-1",
+        "tipping-7",
+        "tipping-8",
+        "tipping-9",
+        "tipping-10",
+        "tipping-21",
+        "tipping-24"
+      ]
+    },
+    {
+      "id": "feedback-38",
+      "name": "Atmospheric ozone changes",
+      "lat": -55,
+      "lon": 100,
+      "description": "Warming alters air circulation and where ozone accumulates. Ozone absorbs both sunlight and infrared energy. Its climate effect depends on altitude and latitude.",
+      "category": "Uncertain",
+      "group": "Uncertain",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 18",
+      "confidence": null,
+      "related": [
+        "tipping-9"
+      ]
+    },
+    {
+      "id": "feedback-39",
+      "name": "Atmospheric chemical reactions",
+      "lat": 6,
+      "lon": 18,
+      "description": "Heat, humidity and sunlight change reaction rates. The resulting changes in methane lifetime, ozone and particles can alter warming in different directions.",
+      "category": "Uncertain",
+      "group": "Uncertain",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 19",
+      "confidence": null,
+      "related": [
+        "tipping-11",
+        "tipping-13"
+      ]
+    },
+    {
+      "id": "feedback-40",
+      "name": "Marine biological carbon uptake",
+      "lat": -53,
+      "lon": -25,
+      "description": "Warming and acidification change plankton communities. The amount of carbon that sinks and stays at depth depends on feeding, decay and mixing.",
+      "category": "Uncertain",
+      "group": "Uncertain",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 40",
+      "confidence": null,
+      "related": [
+        "tipping-7",
+        "tipping-9",
+        "tipping-19",
+        "tipping-24"
+      ]
+    },
+    {
+      "id": "feedback-41",
+      "name": "Phytoplankton sulphur and clouds",
+      "lat": -48,
+      "lon": 135,
+      "description": "Marine plankton produce compounds that release dimethyl sulphide. Its oxidation products can seed clouds. How emissions and cloud brightness respond to warming remains uncertain.",
+      "category": "Uncertain",
+      "group": "Uncertain",
+      "sourceId": "source-12",
+      "locator": "Table 1, item 41",
+      "confidence": null,
+      "related": [
+        "tipping-9",
+        "tipping-24"
+      ]
+    },
+    {
+      "id": "tipping-1",
+      "name": "Greenland ice sheet",
+      "lat": 72,
+      "lon": -42,
+      "description": "As the ice surface lowers into warmer air, melting can sustain further thinning. A commitment to major loss can precede sea level rise by centuries or millennia.",
+      "category": "Potential tipping system",
+      "group": "Ice and frozen ground",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "High · ice sheet",
+      "related": [
+        "feedback-2",
+        "feedback-4",
+        "feedback-28",
+        "feedback-37"
+      ]
+    },
+    {
+      "id": "tipping-2",
+      "name": "West Antarctic ice sheet",
+      "lat": -76,
+      "lon": -110,
+      "description": "Warm ocean water thins floating shelves that restrain inland glaciers. On a bed that deepens inland, grounding-line retreat can sustain further ice discharge.",
+      "category": "Potential tipping system",
+      "group": "Ice and frozen ground",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "High · ice sheet",
+      "related": [
+        "feedback-2",
+        "feedback-4",
+        "feedback-5"
+      ]
+    },
+    {
+      "id": "tipping-3",
+      "name": "East Antarctic inland ice",
+      "lat": -80,
+      "lon": 78,
+      "description": "Sustained warming could lower the high interior ice surface into warmer air. Large-scale loss would take a very long time and requires much stronger warming than in vulnerable marine basins.",
+      "category": "Potential tipping system",
+      "group": "Ice and frozen ground",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Medium · inland ice",
+      "related": [
+        "feedback-2",
+        "feedback-4",
+        "feedback-5"
+      ]
+    },
+    {
+      "id": "tipping-4",
+      "name": "East Antarctic marine basins",
+      "lat": -69,
+      "lon": 115,
+      "description": "Some eastern basins sit below sea level. Retreat into deeper terrain can accelerate discharge if warming waters weaken protective ice shelves.",
+      "category": "Potential tipping system",
+      "group": "Ice and frozen ground",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "High · marine basins",
+      "related": [
+        "feedback-2",
+        "feedback-4",
+        "feedback-5"
+      ]
+    },
+    {
+      "id": "tipping-5",
+      "name": "Permafrost",
+      "lat": 68,
+      "lon": -135,
+      "description": "Melting ground ice can cause abrupt subsidence. Ponds can absorb heat and speed further thaw. Evidence for regional shifts is stronger than for a single worldwide threshold.",
+      "category": "Potential tipping system",
+      "group": "Ice and frozen ground",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Medium · regional land thaw",
+      "related": [
+        "feedback-1",
+        "feedback-3",
+        "feedback-11",
+        "feedback-14",
+        "feedback-22",
+        "feedback-25"
+      ]
+    },
+    {
+      "id": "tipping-6",
+      "name": "Mountain glaciers",
+      "lat": 29,
+      "lon": 86,
+      "description": "As a glacier thins, its surface can fall below the zone where winter snow survives summer. Some glaciers can lose their accumulation zone entirely.",
+      "category": "Potential tipping system",
+      "group": "Ice and frozen ground",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Medium · regional",
+      "related": [
+        "feedback-2",
+        "feedback-3",
+        "feedback-4",
+        "feedback-31"
+      ]
+    },
+    {
+      "id": "tipping-7",
+      "name": "Atlantic overturning (AMOC)",
+      "lat": 50.8,
+      "lon": -35,
+      "description": "Freshening can inhibit dense water formation. Weaker overturning can import less salt, reinforcing freshening. A major slowdown would alter heat transport. Wind would still drive part of the Gulf Stream.",
+      "category": "Potential tipping system",
+      "group": "Ocean and atmospheric circulation",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Medium · Atlantic basin",
+      "related": [
+        "feedback-8",
+        "feedback-9",
+        "feedback-10",
+        "feedback-28",
+        "feedback-37",
+        "feedback-40"
+      ]
+    },
+    {
+      "id": "tipping-8",
+      "name": "North Atlantic Subpolar Gyre",
+      "lat": 57,
+      "lon": -45,
+      "description": "A fresher surface layer can stop winter mixing from reaching deep water. Local cooling and circulation changes could occur even without a basin-wide AMOC collapse.",
+      "category": "Potential tipping system",
+      "group": "Ocean and atmospheric circulation",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Medium · regional convection",
+      "related": [
+        "feedback-9",
+        "feedback-30",
+        "feedback-37"
+      ]
+    },
+    {
+      "id": "tipping-9",
+      "name": "Southern Ocean overturning",
+      "lat": -66,
+      "lon": 0,
+      "description": "Antarctic meltwater can make the surface more buoyant, reducing the sinking of dense water. A shift would affect deep ocean ventilation and heat storage.",
+      "category": "Potential tipping system",
+      "group": "Ocean and atmospheric circulation",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Medium · Southern Ocean",
+      "related": [
+        "feedback-1",
+        "feedback-8",
+        "feedback-9",
+        "feedback-10",
+        "feedback-12",
+        "feedback-30",
+        "feedback-37",
+        "feedback-38",
+        "feedback-40",
+        "feedback-41"
+      ]
+    },
+    {
+      "id": "tipping-10",
+      "name": "West African monsoon",
+      "lat": 13,
+      "lon": 0,
+      "description": "Rain supports vegetation, which changes land reflectivity and moisture supply. These interactions could amplify abrupt drying or greening. The direction and threshold remain uncertain.",
+      "category": "Potential tipping system",
+      "group": "Ocean and atmospheric circulation",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Low · regional",
+      "related": [
+        "feedback-7",
+        "feedback-8",
+        "feedback-24",
+        "feedback-27",
+        "feedback-29",
+        "feedback-33",
+        "feedback-35",
+        "feedback-36",
+        "feedback-37"
+      ]
+    },
+    {
+      "id": "tipping-11",
+      "name": "Tropical rainforests",
+      "lat": -5,
+      "lon": -61,
+      "description": "Forest loss weakens rainfall recycling and exposes trees to drought and fire. In the Amazon, evidence for local transitions is stronger than for simultaneous basin-wide collapse.",
+      "category": "Potential tipping system",
+      "group": "Terrestrial ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Amazon · high locally, medium regionally, low continentally",
+      "related": [
+        "feedback-7",
+        "feedback-15",
+        "feedback-18",
+        "feedback-21",
+        "feedback-24",
+        "feedback-26",
+        "feedback-32",
+        "feedback-34",
+        "feedback-39"
+      ]
+    },
+    {
+      "id": "tipping-12",
+      "name": "Tropical dry forests",
+      "lat": -7,
+      "lon": -40,
+      "description": "Longer droughts can prevent seedling establishment. Once grasses occupy gaps, repeated fires can keep the canopy open. Outcomes depend heavily on land use.",
+      "category": "Potential tipping system",
+      "group": "Terrestrial ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Evidence varies by landscape",
+      "related": [
+        "feedback-18",
+        "feedback-21",
+        "feedback-24",
+        "feedback-26",
+        "feedback-34"
+      ]
+    },
+    {
+      "id": "tipping-13",
+      "name": "Boreal forests",
+      "lat": 55,
+      "lon": -108,
+      "description": "Fire, drought and insects can prevent conifers returning after disturbance. Northern expansion and southern dieback need not happen together.",
+      "category": "Potential tipping system",
+      "group": "Terrestrial ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Medium · regional dieback",
+      "related": [
+        "feedback-3",
+        "feedback-18",
+        "feedback-19",
+        "feedback-20",
+        "feedback-21",
+        "feedback-22",
+        "feedback-26",
+        "feedback-32",
+        "feedback-34",
+        "feedback-36",
+        "feedback-39"
+      ]
+    },
+    {
+      "id": "tipping-14",
+      "name": "Temperate forests",
+      "lat": 45,
+      "lon": 14,
+      "description": "Repeated drought and fire can eliminate seed sources before replacement trees mature. A local forest may shift to shrubland even after the original stress eases.",
+      "category": "Potential tipping system",
+      "group": "Terrestrial ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Low · local",
+      "related": [
+        "feedback-18",
+        "feedback-20",
+        "feedback-21",
+        "feedback-24",
+        "feedback-26",
+        "feedback-32",
+        "feedback-34"
+      ]
+    },
+    {
+      "id": "tipping-15",
+      "name": "Arctic tundra",
+      "lat": 70,
+      "lon": 151,
+      "description": "Shrub growth changes snow trapping and insulation. Ground collapse after thaw can also reorganise drainage, leaving wetter or drier vegetation states.",
+      "category": "Potential tipping system",
+      "group": "Terrestrial ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Evidence varies by process and scale",
+      "related": [
+        "feedback-1",
+        "feedback-3",
+        "feedback-14",
+        "feedback-16",
+        "feedback-19",
+        "feedback-22",
+        "feedback-23",
+        "feedback-29",
+        "feedback-30"
+      ]
+    },
+    {
+      "id": "tipping-16",
+      "name": "Savannas and grasslands",
+      "lat": -14,
+      "lon": 28,
+      "description": "Grasses supply fuel for fires that suppress young trees. If woody cover becomes dense enough to shade out grass, fires weaken and woodland can persist.",
+      "category": "Potential tipping system",
+      "group": "Terrestrial ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Medium · landscape",
+      "related": [
+        "feedback-21",
+        "feedback-22",
+        "feedback-23",
+        "feedback-24",
+        "feedback-26",
+        "feedback-27",
+        "feedback-33",
+        "feedback-34"
+      ]
+    },
+    {
+      "id": "tipping-17",
+      "name": "Drylands",
+      "lat": 18,
+      "lon": 10,
+      "description": "Bare ground sheds rainfall and loses fertile soil. Once vegetation patches become isolated, runoff and erosion can prevent plants from re-establishing.",
+      "category": "Potential tipping system",
+      "group": "Terrestrial ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Medium · local, low regionally",
+      "related": [
+        "feedback-22",
+        "feedback-24",
+        "feedback-26",
+        "feedback-27",
+        "feedback-33",
+        "feedback-35"
+      ]
+    },
+    {
+      "id": "tipping-18",
+      "name": "Peat bogs",
+      "lat": 57,
+      "lon": -4,
+      "description": "A falling water table exposes peat to decay and burning. Loss of water-retaining moss can make it harder to restore the wet conditions that build peat.",
+      "category": "Potential tipping system",
+      "group": "Terrestrial ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Medium · local",
+      "related": [
+        "feedback-14",
+        "feedback-15",
+        "feedback-16",
+        "feedback-21",
+        "feedback-22",
+        "feedback-23",
+        "feedback-25",
+        "feedback-36"
+      ]
+    },
+    {
+      "id": "tipping-19",
+      "name": "Warm-water coral reefs",
+      "lat": -17,
+      "lon": 146,
+      "description": "Repeated heat stress can kill corals before they recover. Algae can then occupy the reef and hinder recruitment of new corals.",
+      "category": "Potential tipping system",
+      "group": "Aquatic and coastal ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "High · local and regional clusters",
+      "related": [
+        "feedback-10",
+        "feedback-28",
+        "feedback-40"
+      ]
+    },
+    {
+      "id": "tipping-20",
+      "name": "Mangrove forests",
+      "lat": 22,
+      "lon": 89,
+      "description": "If sea level rises faster than sediment accumulates, roots can drown. Losing roots reduces sediment capture, which can accelerate loss of elevation.",
+      "category": "Potential tipping system",
+      "group": "Aquatic and coastal ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "High · local, medium regionally",
+      "related": [
+        "feedback-6",
+        "feedback-13"
+      ]
+    },
+    {
+      "id": "tipping-21",
+      "name": "Kelp forests",
+      "lat": 36,
+      "lon": -122,
+      "description": "Heatwaves can strip kelp from reefs. Grazing by sea urchins can keep the rocky bottom bare long after waters cool.",
+      "category": "Potential tipping system",
+      "group": "Aquatic and coastal ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "High · local",
+      "related": [
+        "feedback-13",
+        "feedback-37"
+      ]
+    },
+    {
+      "id": "tipping-22",
+      "name": "Seagrass meadows",
+      "lat": -25,
+      "lon": 113.5,
+      "description": "Seagrass roots stabilise sediment. Once a meadow thins, waves can stir up mud and block the light needed for regrowth.",
+      "category": "Potential tipping system",
+      "group": "Aquatic and coastal ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Medium · regional",
+      "related": [
+        "feedback-13"
+      ]
+    },
+    {
+      "id": "tipping-23",
+      "name": "Freshwater lakes",
+      "lat": 41.8,
+      "lon": -82.5,
+      "description": "Excess nutrients fuel blooms. Decay consumes oxygen, and low oxygen can release phosphorus from sediment, sustaining blooms even after external inputs decline.",
+      "category": "Potential tipping system",
+      "group": "Aquatic and coastal ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "High · local nutrient-driven oxygen loss",
+      "related": [
+        "feedback-17",
+        "feedback-25"
+      ]
+    },
+    {
+      "id": "tipping-24",
+      "name": "Fisheries",
+      "lat": 47,
+      "lon": -51,
+      "description": "Overfishing and changing water temperatures can reorganise food webs. Predators of juvenile fish may become abundant enough to slow stock recovery. Evidence differs across species.",
+      "category": "Potential tipping system",
+      "group": "Aquatic and coastal ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "High · regional cod stocks",
+      "related": [
+        "feedback-9",
+        "feedback-12",
+        "feedback-37",
+        "feedback-40",
+        "feedback-41"
+      ]
+    },
+    {
+      "id": "tipping-25",
+      "name": "River deltas",
+      "lat": 30,
+      "lon": -90,
+      "description": "When sediment supply falls behind subsidence and rising seas, vegetation can drown. Loss of sediment-trapping roots can accelerate conversion to open water.",
+      "category": "Potential tipping system",
+      "group": "Aquatic and coastal ecosystems",
+      "sourceId": "source-13",
+      "locator": "Figure 2.2.1 and chapter 2.2",
+      "confidence": "Low · local",
+      "related": [
+        "feedback-6",
+        "feedback-13",
+        "feedback-16"
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "id": "site-1",
+      "name": "Amazon rainforest",
+      "lat": -5,
+      "lon": -61,
+      "type": "leaf",
+      "description": "Trees return water to the air through their leaves. Winds carry that moisture inland, where it can fall again as rain. Forest loss can weaken this recycling and leave downwind trees more vulnerable to fire.",
+      "sourceIds": [
+        "source-4",
+        "source-5"
+      ],
+      "guide": "tour-1"
+    },
+    {
+      "id": "site-2",
+      "name": "Boreal wildfires",
+      "lat": 54,
+      "lon": -105,
+      "type": "fire",
+      "description": "Smoke contains black carbon, or soot. Winds can carry some of it to distant snowfields. Where it settles matters as much as how much burns.",
+      "sourceIds": [
+        "source-1"
+      ],
+      "guide": "tour-2"
+    },
+    {
+      "id": "site-3",
+      "name": "Permafrost",
+      "lat": 68,
+      "lon": -135,
+      "type": "ice",
+      "description": "As frozen soil thaws, microbes break down old organic matter. Oxygen-rich soils mostly release CO₂. Waterlogged areas can also produce methane, a powerful warming gas.",
+      "sourceIds": [
+        "source-2"
+      ],
+      "guide": "tour-3"
+    },
+    {
+      "id": "site-4",
+      "name": "Greenland ice sheet",
+      "lat": 70,
+      "lon": -41,
+      "type": "icecap",
+      "description": "Fresh meltwater makes surface water less salty and less dense. Along with ocean warming, that can hinder deep mixing in the North Atlantic. The size of the effect remains uncertain.",
+      "sourceIds": [
+        "source-1",
+        "source-3"
+      ],
+      "guide": "tour-4"
+    },
+    {
+      "id": "site-5",
+      "name": "AMOC",
+      "lat": 50.8,
+      "lon": -35,
+      "type": "water",
+      "description": "The Atlantic Meridional Overturning Circulation carries warm upper waters north and colder deep water south. A slowdown changes heat transport and can shift tropical rainfall patterns.",
+      "sourceIds": [
+        "source-3"
+      ],
+      "guide": "tour-4"
+    },
+    {
+      "id": "site-6",
+      "name": "Gulf Stream",
+      "lat": 33.6,
+      "lon": -76,
+      "type": "water",
+      "description": "This fast current off the US coast carries heat north. It forms part of the AMOC and also belongs to a wind-driven gyre. Even a collapse of overturning would leave wind-driven flow.",
+      "sourceIds": [
+        "source-3"
+      ],
+      "guide": "tour-4"
+    },
+    {
+      "id": "site-7",
+      "name": "Congo Basin",
+      "lat": -2,
+      "lon": 19,
+      "type": "leaf",
+      "description": "Forest canopies release moisture that contributes to rain over Central Africa. How much rainfall changes after clearing depends on wind, season and the scale of forest loss.",
+      "sourceIds": [
+        "source-9"
+      ],
+      "guide": null
+    },
+    {
+      "id": "site-8",
+      "name": "Mountain pine beetle",
+      "lat": 53,
+      "lon": -124,
+      "type": "links",
+      "description": "Milder winters can allow more beetles to survive. In British Columbia, an outbreak killed enough trees to change the regional carbon balance. Host trees, drought and forest age all shaped the outcome.",
+      "sourceIds": [
+        "source-6"
+      ],
+      "guide": "tour-5"
+    },
+    {
+      "id": "site-9",
+      "name": "Siberian permafrost",
+      "lat": 67,
+      "lon": 128,
+      "type": "ice",
+      "description": "Ice-rich ground can subside abruptly when it thaws. If water pools in the depression, low oxygen can favour methane production. Drainage can change the outcome.",
+      "sourceIds": [
+        "source-2"
+      ],
+      "guide": "tour-3"
+    },
+    {
+      "id": "site-10",
+      "name": "Himalayan glaciers",
+      "lat": 29,
+      "lon": 86,
+      "type": "icecap",
+      "description": "Dark particles on snow absorb sunlight. Earlier snow loss exposes darker rock or ice, which absorbs still more energy. Local weather also controls melt.",
+      "sourceIds": [
+        "source-1"
+      ],
+      "guide": "tour-2"
+    },
+    {
+      "id": "site-11",
+      "name": "Indonesian peat fires",
+      "lat": -1,
+      "lon": 113,
+      "type": "fire",
+      "description": "Drained peat can burn deep underground in dry years, releasing stored carbon and smoke. Warming can add to fire risk where peat remains drained.",
+      "sourceIds": [
+        "source-10"
+      ],
+      "guide": null
+    },
+    {
+      "id": "site-12",
+      "name": "Antarctic ice",
+      "lat": -76,
+      "lon": -105,
+      "type": "icecap",
+      "description": "Where bedrock slopes down inland, retreat of grounded ice can expose thicker ice to the sea and accelerate further loss. Local bed geometry matters.",
+      "sourceIds": [
+        "source-8"
+      ],
+      "guide": null
+    }
+  ],
+  "tours": [
+    {
+      "id": "tour-1",
+      "name": "Forest and rainfall",
+      "category": "A reinforcing loop",
+      "description": "In drought, a thinner canopy can make it harder for the remaining forest to generate rain.",
+      "steps": [
+        {
+          "text": "Trees die or are cleared",
+          "site": "site-1"
+        },
+        {
+          "text": "Less moisture returns to the air",
+          "site": "site-1"
+        },
+        {
+          "text": "Downwind rainfall can decline",
+          "site": "site-1"
+        },
+        {
+          "text": "Drought and fire kill more trees",
+          "site": "site-1"
+        }
+      ],
+      "sourceIds": [
+        "source-4",
+        "source-5"
+      ]
+    },
+    {
+      "id": "tour-2",
+      "name": "Fire, soot and ice",
+      "category": "A reinforcing loop",
+      "description": "The path of smoke varies. This illustrates what can happen when soot from a fire reaches snow.",
+      "steps": [
+        {
+          "text": "Heat and drought promote fire",
+          "site": "site-2"
+        },
+        {
+          "text": "Soot darkens snow and ice",
+          "site": "site-4"
+        },
+        {
+          "text": "Darker surfaces absorb more sunlight",
+          "site": "site-4"
+        },
+        {
+          "text": "Extra warming can raise fire risk",
+          "site": "site-2"
+        }
+      ],
+      "sourceIds": [
+        "source-1"
+      ]
+    },
+    {
+      "id": "tour-3",
+      "name": "Thaw and methane",
+      "category": "A reinforcing loop",
+      "description": "Thaw happens across many landscapes at different rates. There is no single global methane switch.",
+      "steps": [
+        {
+          "text": "Warming thaws frozen ground",
+          "site": "site-3"
+        },
+        {
+          "text": "Microbes consume exposed carbon",
+          "site": "site-3"
+        },
+        {
+          "text": "Wet soils can release methane",
+          "site": "site-3"
+        },
+        {
+          "text": "Greenhouse gases add warming",
+          "site": "site-3"
+        }
+      ],
+      "sourceIds": [
+        "source-2"
+      ]
+    },
+    {
+      "id": "tour-4",
+      "name": "Atlantic circulation",
+      "category": "A possible tipping point",
+      "description": "Weakening is expected with warming. Whether and when a major transition could occur remains uncertain.",
+      "steps": [
+        {
+          "text": "Greenland adds fresh water",
+          "site": "site-4"
+        },
+        {
+          "text": "Less dense water sinks less readily",
+          "site": "site-5"
+        },
+        {
+          "text": "Overturning can weaken",
+          "site": "site-5"
+        },
+        {
+          "text": "Reduced northward salt transport can reinforce freshening",
+          "site": "site-5"
+        }
+      ],
+      "sourceIds": [
+        "source-3",
+        "source-11"
+      ]
+    },
+    {
+      "id": "tour-5",
+      "name": "Beetles and carbon",
+      "category": "An observed interaction",
+      "description": "Researchers estimated that an outbreak turned affected Canadian forests into a net carbon source. The strength of the return effect on beetles is uncertain.",
+      "steps": [
+        {
+          "text": "Milder winters aid survival",
+          "site": "site-8"
+        },
+        {
+          "text": "Beetles kill more host trees",
+          "site": "site-8"
+        },
+        {
+          "text": "Dead wood decays and uptake falls",
+          "site": "site-8"
+        },
+        {
+          "text": "Extra CO₂ contributes to warming",
+          "site": "site-8"
+        }
+      ],
+      "sourceIds": [
+        "source-6"
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "id": "boundary-1",
+      "name": "Climate change",
+      "description": "Greenhouse gases alter Earth’s energy balance. Thawing soils can amplify the change.",
+      "sourceId": "source-7",
+      "site": "site-3"
+    },
+    {
+      "id": "boundary-2",
+      "name": "Biosphere integrity",
+      "description": "Species and ecological functions help ecosystems withstand disturbance. Insects can reshape entire forests.",
+      "sourceId": "source-7",
+      "site": "site-8"
+    },
+    {
+      "id": "boundary-3",
+      "name": "Land-system change",
+      "description": "Clearing forests alters carbon storage and water cycling.",
+      "sourceId": "source-7",
+      "site": "site-1"
+    },
+    {
+      "id": "boundary-4",
+      "name": "Freshwater change",
+      "description": "Rivers and soil moisture sustain living systems. Forests affect both by recycling water.",
+      "sourceId": "source-7",
+      "site": "site-7"
+    },
+    {
+      "id": "boundary-5",
+      "name": "Biogeochemical flows",
+      "description": "Excess nitrogen and phosphorus from farms can feed algal blooms and deplete oxygen in coastal waters.",
+      "sourceId": "source-7",
+      "site": null
+    },
+    {
+      "id": "boundary-6",
+      "name": "Ocean acidification",
+      "description": "Seawater absorbs CO₂. The resulting changes in chemistry make it harder for many organisms to build shells.",
+      "sourceId": "source-7",
+      "site": null
+    },
+    {
+      "id": "boundary-7",
+      "name": "Atmospheric aerosol loading",
+      "description": "Airborne particles influence clouds and rainfall. Some also darken ice after settling.",
+      "sourceId": "source-7",
+      "site": "site-2"
+    },
+    {
+      "id": "boundary-8",
+      "name": "Stratospheric ozone depletion",
+      "description": "Loss of high-altitude ozone lets more damaging ultraviolet radiation reach the surface.",
+      "sourceId": "source-7",
+      "site": null
+    },
+    {
+      "id": "boundary-9",
+      "name": "Novel entities",
+      "description": "Synthetic chemicals and plastics can accumulate and spread faster than their ecological effects can be assessed.",
+      "sourceId": "source-7",
+      "site": null
+    }
+  ],
+  "currents": [
+    {
+      "id": "current-1",
+      "name": "Florida Current & Gulf Stream",
+      "flow": "warm upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -86,
+            21.8
+          ],
+          [
+            -86.6,
+            24.3
+          ],
+          [
+            -85.5,
+            25
+          ],
+          [
+            -83.5,
+            24
+          ],
+          [
+            -81.7,
+            23.7
+          ],
+          [
+            -80.1,
+            24.6
+          ],
+          [
+            -79.75,
+            26
+          ],
+          [
+            -79.75,
+            27.6
+          ],
+          [
+            -79.7,
+            29.5
+          ],
+          [
+            -78.6,
+            31.5
+          ],
+          [
+            -76,
+            33.6
+          ],
+          [
+            -74.7,
+            35.3
+          ],
+          [
+            -72,
+            36.9
+          ],
+          [
+            -69,
+            37.6
+          ],
+          [
+            -65,
+            38.8
+          ],
+          [
+            -61,
+            38.4
+          ],
+          [
+            -56,
+            39.6
+          ],
+          [
+            -51,
+            40
+          ],
+          [
+            -48,
+            41.6
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-2",
+      "name": "North Atlantic Current",
+      "flow": "warm upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -48,
+            41.6
+          ],
+          [
+            -45,
+            44
+          ],
+          [
+            -44,
+            47
+          ],
+          [
+            -41,
+            49.6
+          ],
+          [
+            -35,
+            50.8
+          ],
+          [
+            -29,
+            51.2
+          ],
+          [
+            -22,
+            52.7
+          ],
+          [
+            -17,
+            55
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-3",
+      "name": "Norwegian Atlantic Current",
+      "flow": "warm upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17,
+            55
+          ],
+          [
+            -12,
+            57.5
+          ],
+          [
+            -8,
+            60
+          ],
+          [
+            -4,
+            61.7
+          ],
+          [
+            1,
+            64
+          ],
+          [
+            5,
+            66.5
+          ],
+          [
+            10,
+            69
+          ],
+          [
+            15,
+            71.5
+          ],
+          [
+            21,
+            72.7
+          ],
+          [
+            30,
+            73.2
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-4",
+      "name": "West Spitsbergen Current",
+      "flow": "warm upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15,
+            71.5
+          ],
+          [
+            11,
+            74
+          ],
+          [
+            9,
+            77
+          ],
+          [
+            8,
+            79.4
+          ],
+          [
+            13,
+            80.5
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-5",
+      "name": "Irminger branch",
+      "flow": "warm upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17,
+            55
+          ],
+          [
+            -21,
+            57.8
+          ],
+          [
+            -28,
+            59
+          ],
+          [
+            -32,
+            60.5
+          ],
+          [
+            -30,
+            63
+          ],
+          [
+            -26,
+            65
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-6",
+      "name": "Subtropical recirculation",
+      "flow": "warm upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -29,
+            51.2
+          ],
+          [
+            -22,
+            47
+          ],
+          [
+            -17,
+            40
+          ],
+          [
+            -16,
+            35
+          ],
+          [
+            -17,
+            32
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-7",
+      "name": "Canary Current",
+      "flow": "cool upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17,
+            32
+          ],
+          [
+            -16.5,
+            30
+          ],
+          [
+            -18,
+            27
+          ],
+          [
+            -20,
+            23
+          ],
+          [
+            -21.5,
+            19
+          ],
+          [
+            -25,
+            14.5
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-8",
+      "name": "North Equatorial Current",
+      "flow": "warm upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -25,
+            14.5
+          ],
+          [
+            -32,
+            14
+          ],
+          [
+            -42,
+            13
+          ],
+          [
+            -51,
+            13.5
+          ],
+          [
+            -58,
+            14
+          ],
+          [
+            -61.3,
+            14.3
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-9",
+      "name": "Caribbean & Yucatán currents",
+      "flow": "warm upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -61.3,
+            14.3
+          ],
+          [
+            -66,
+            14.5
+          ],
+          [
+            -72,
+            15
+          ],
+          [
+            -77,
+            16
+          ],
+          [
+            -81,
+            17.5
+          ],
+          [
+            -85,
+            19
+          ],
+          [
+            -86,
+            21.8
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-10",
+      "name": "East Greenland Current",
+      "flow": "cool upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5,
+            80
+          ],
+          [
+            -10,
+            76
+          ],
+          [
+            -16,
+            72
+          ],
+          [
+            -20,
+            68
+          ],
+          [
+            -28,
+            66
+          ],
+          [
+            -34,
+            63.5
+          ],
+          [
+            -40,
+            60
+          ],
+          [
+            -44.4,
+            58.8
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-11",
+      "name": "West Greenland Current",
+      "flow": "cool upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -44.4,
+            58.8
+          ],
+          [
+            -49,
+            60
+          ],
+          [
+            -53,
+            63
+          ],
+          [
+            -55,
+            66
+          ],
+          [
+            -55.5,
+            69
+          ],
+          [
+            -58,
+            71
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-12",
+      "name": "Labrador Current",
+      "flow": "cool upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -61,
+            67
+          ],
+          [
+            -62,
+            63
+          ],
+          [
+            -61.8,
+            60
+          ],
+          [
+            -59,
+            56
+          ],
+          [
+            -54,
+            53
+          ],
+          [
+            -51,
+            50
+          ],
+          [
+            -49,
+            47
+          ],
+          [
+            -50,
+            44
+          ],
+          [
+            -54,
+            43
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-13",
+      "name": "Nordic overflows",
+      "flow": "deep return",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -29,
+            67
+          ],
+          [
+            -31,
+            65
+          ],
+          [
+            -37,
+            62
+          ],
+          [
+            -42,
+            59
+          ],
+          [
+            -46,
+            58
+          ],
+          [
+            -51,
+            58.5
+          ],
+          [
+            -55,
+            56
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-14",
+      "name": "Deep western boundary flow",
+      "flow": "deep return",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -55,
+            56
+          ],
+          [
+            -52,
+            53
+          ],
+          [
+            -47,
+            50
+          ],
+          [
+            -45,
+            46
+          ],
+          [
+            -47,
+            43
+          ],
+          [
+            -55,
+            41.7
+          ],
+          [
+            -62,
+            41.5
+          ],
+          [
+            -69,
+            39.2
+          ],
+          [
+            -73,
+            36
+          ],
+          [
+            -75,
+            32
+          ],
+          [
+            -75.5,
+            28
+          ],
+          [
+            -74,
+            25
+          ],
+          [
+            -70,
+            22
+          ],
+          [
+            -64,
+            20.5
+          ],
+          [
+            -58,
+            17
+          ],
+          [
+            -54,
+            11
+          ],
+          [
+            -47,
+            7
+          ],
+          [
+            -41,
+            3
+          ],
+          [
+            -35,
+            -1
+          ],
+          [
+            -31.8,
+            -5
+          ],
+          [
+            -32,
+            -11
+          ],
+          [
+            -36,
+            -18
+          ],
+          [
+            -37,
+            -22
+          ],
+          [
+            -43,
+            -26
+          ],
+          [
+            -48,
+            -31
+          ],
+          [
+            -51,
+            -36
+          ],
+          [
+            -49,
+            -41
+          ],
+          [
+            -39,
+            -46
+          ],
+          [
+            -25,
+            -49
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-15",
+      "name": "South Equatorial & North Brazil currents",
+      "flow": "warm upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            14,
+            -32
+          ],
+          [
+            6,
+            -26
+          ],
+          [
+            -3,
+            -20
+          ],
+          [
+            -12,
+            -15
+          ],
+          [
+            -23,
+            -11
+          ],
+          [
+            -30,
+            -8
+          ],
+          [
+            -33,
+            -5
+          ],
+          [
+            -37,
+            -2
+          ],
+          [
+            -42,
+            1
+          ],
+          [
+            -48,
+            5
+          ],
+          [
+            -54,
+            9
+          ],
+          [
+            -58,
+            14
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    },
+    {
+      "id": "current-16",
+      "name": "Benguela Current",
+      "flow": "cool upper",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12,
+            -37
+          ],
+          [
+            13,
+            -33
+          ],
+          [
+            12,
+            -28
+          ],
+          [
+            10,
+            -24
+          ],
+          [
+            8,
+            -19
+          ],
+          [
+            3,
+            -15
+          ],
+          [
+            -6,
+            -13
+          ],
+          [
+            -16,
+            -11
+          ],
+          [
+            -23,
+            -11
+          ]
+        ]
+      },
+      "basis": "Illustrative paths drawn by the atlas author. References explain circulation, not exact coordinates.",
+      "sourceIds": [
+        "source-3",
+        "source-14"
+      ]
+    }
+  ],
+  "weather": {
+    "ocean": "ocean.json",
+    "air": "air.json",
+    "airNormals": "normals.json",
+    "scope": "Dated snapshots. The interactive atlas queries more recent values on demand. Use its JSON export for the displayed layer."
+  }
+}

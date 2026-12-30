@@ -25,6 +25,10 @@ function earth(){
  let u=(l+Math.atan2(x,z*c-y*s)*651.89865)&4095,v=clamp(Math.floor(1024-Math.asin(clamp(y*c+z*s,-1,1))*651.89865),0,2047),k=(u+v*4096)*4,p=(j*n+i)*4
  let light=.29+.84*Math.max(0,.87*z+.42*y-.38*x),rim=(1-z)**3,glow=rim*(1+.52*y-.25*x)
  data[p]=texture[k]*light+glow*53;data[p+1]=texture[k+1]*light+glow*144;data[p+2]=texture[k+2]*light+glow*248;data[p+3]=255
+ if(mode==='ocean'&&obs.ocean){
+ const val=obs.ocean[metric][Math.floor(v*180/2048)*360+Math.floor(u*360/4096)]
+ if(val!==null){const rgb=colour(val);for(let q=0;q<3;q++)data[p+q]=data[p+q]*.13+rgb[q]*.87}
+ }
  }}sc.putImageData(img,0,0)}
  let g=ctx.createRadialGradient(X,Y,R*.98,X,Y,R*1.32);g.addColorStop(0,'#70cdffdc');g.addColorStop(.09,'#2176e564');g.addColorStop(.35,'#0c50ba28');g.addColorStop(1,'#07367c00');ctx.fillStyle=g;ctx.fillRect(X-1.32*R,Y-1.32*R,R*2.64,R*2.64)
  ctx.drawImage(sphere,X-R,Y-R,2*R,2*R)
@@ -46,10 +50,11 @@ function draw(){
  ctx.clearRect(0,0,W,H);ctx.drawImage(stars,0,0);earth()
  mat.makeRotationX(lat*rad).multiply(new THREE.Matrix4().makeRotationY(-lon*rad))
  hits=[]
- if(page===7||page===0||[4,5,3].includes(focusId)||story===3||[36,47,48].includes(selected))drawSea()
- if((page===1||page===2)&&story===-1&&focusId===-1||page===7){
+ drawWeather()
+ if(page===8&&showFlow&&mode==="ocean"||page===7||page===0&&showFlow||[4,5,3].includes(focusId)||story===3||[36,47,48].includes(selected))drawSea()
+ if((page===1||page===2)&&story===-1&&focusId===-1||page===7||page===8){
  labelsArr.forEach(el=>el.style.visibility='hidden')
- if(page!==7)mapEntries()
+ if(page!==7&&page!==8)mapEntries()
  return
  }
  let pts=nodes.map(n=>point(n[1],n[2]).applyMatrix4(mat)),visible=i=>pts[i].z>.035&&(i!==7||focusId===7||page===4||lon< -83)
@@ -111,7 +116,7 @@ function show(i){
  if(i===3)fill('Nine global processes',tabs[i],'<p>These boundaries describe a safe operating space for humanity. Crossing one increases risk without necessarily triggering an immediate tipping point.</p>'+boundaries.map(([n],j)=>row(n,'boundary('+j+')','bounds')).join('')+link([6]))
  if(i===4){fill('Complex adaptive systems',tabs[i],'<p>A warmer winter changes which insects survive. The insects change the forest. The forest changes how much carbon stays in the air.</p>'+trace(4)+'<h3>What might we be missing?</h3><p>Imagine a local insect emerging before its predator after a warm spring. Would more larvae survive and strip leaves from trees? This is a hypothesis. To test it, compare emergence dates, leaf loss and tree growth over several seasons.</p>'+link([5]));target(7,1.1)}
  if(i===5)fill('Browse the globe','Earth systems',nodes.map((_,j)=>place(j)).join(''))
- if(i===6)fill('Planetary Council','Earth Atlas','<p>Drag Earth to rotate it. Pick a label or use Earth systems to visit any location. Pause stops the moving signals and guided steps.</p><p>The atlas pairs 41 feedbacks from Ripple et al. with 25 categories from the 2025 report map. These are overlapping ways of looking at the Earth. Connections are illustrative. Arrows show the direction of ocean flow. Moving dots show the direction of a connection. Small rings mark local feedbacks. Locations are illustrative. Paths, speeds and sizes do not represent measured flows or forecasts.</p><h3>Research and credits</h3>'+link(refs.map((_,j)=>j))+'<p>NASA Blue Marble imagery via three-globe. Clouds and 3D calculations via Three.js.</p>')
+ if(i===6)fill('Planetary Council','Earth Atlas','<p>Drag Earth to rotate it. Pick a label or use Earth systems to visit any location. Pause stops the moving signals and guided steps.</p><p>The atlas pairs 41 feedbacks from Ripple et al. with 25 categories from the 2025 report map. These are overlapping ways of looking at the Earth. Connections are illustrative. Arrows show the direction of ocean flow. Moving dots show the direction of a connection. Small rings mark local feedbacks. Locations are illustrative. Paths, speeds and sizes do not represent measured flows or forecasts.</p><a target="_blank" href="data/atlas.json">Atlas data and references · JSON</a><a target="_blank" href="data/manifest.json">Weather and data catalogue · JSON</a><h3>Research and credits</h3>'+link(refs.map((_,j)=>j))+'<p>NASA Blue Marble imagery via three-globe. Clouds and 3D calculations via Three.js.</p>')
 }
 function boundary(i){let [n,d,j]=boundaries[i];fill('',n,'<p>'+d+'</p>'+(j!=null?place(j):'')+link([6]),true);if(j!=null)target(j)}
 function detail(i){
@@ -131,6 +136,6 @@ function guide(i){
 }
 function flow(){if($('#flow'))$('#flow').innerHTML=svg(playing?'pause':'play')+(playing?'Pause steps':'Play steps')}
 var timer;function schedule(){clearTimeout(timer);if(playing&&story>=0)timer=setTimeout(()=>{if(playing&&story>=0)jump((stage+1)%4)},4800)}
-function jump(j){stage=j;schedule();target(stories[story][4][j],1.25);document.querySelectorAll('.step').forEach((el,k)=>el.classList.toggle('on',j===k))}
+function jump(j){stage=j;schedule();target(story===2&&focusId===8?8:stories[story][4][j],1.25);document.querySelectorAll('.step').forEach((el,k)=>el.classList.toggle('on',j===k))}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')show(0)})
 nav.children[0].classList.add('active');document.addEventListener('DOMContentLoaded',()=>requestAnimationFrame(tick))

@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "format": "application/json",
+  "published": "2026-12-30",
+  "paths": "Resolve relative to this manifest",
+  "files": [
+    {
+      "id": "atlas",
+      "path": "atlas.json",
+      "sha256": "f3b2305d2ffbcfa33cf5e1934bba0ef2ded5ee6d1824d6b324f613b1f95ba7f5",
+      "bytes": 67597
+    },
+    {
+      "id": "air",
+      "path": "air.json",
+      "sha256": "a4e28f9394604fe133e0fa8658a7956db0e5f9373b69680ef2a513907353c70c",
+      "bytes": 3344,
+      "date": "2026-12-24",
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-5,54,68,70,50.8,33.6,-2,53,67,29,-1,-76&longitude=-61,-105,-135,-41,-35,-76,19,-124,128,86,113,-105&start_date=2026-12-14&end_date=2026-12-29&daily=temperature_2m_mean&models=era5&cell_selection=nearest&elevation=nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan&timezone=GMT",
+      "reference": "1991-2020"
+    },
+    {
+      "id": "normals",
+      "path": "normals.json",
+      "sha256": "56d65ddefad828108d1fb177a9201eb870d138295b047e8c6c7f37787402ded9",
+      "bytes": 68691,
+      "reference": "1991-2020"
+    },
+    {
+      "id": "ocean",
+      "path": "ocean.json",
+      "sha256": "0b3ad7eab7cc0c59d507354c397acb1523952c0dcdb12710fc341be3f7346972",
+      "bytes": 685293,
+      "date": "2026-12-29",
+      "source": "https://www.ncei.noaa.gov/data/sea-surface-temperature-optimum-interpolation/v2.1/access/avhrr/202612/oisst-avhrr-v02r01.20261229_preliminary.nc",
+      "reference": "1971-2000 OI.v2 SST"
+    }
+  ],
+  "verification": "Run node export.cjs --check and python verify.py from the repository root. Optional argument to verify.py is the original NOAA NetCDF file.",
+  "update": "Files are fixed snapshots. The browser requests new data on first use of each layer. Export displayed JSON for that session. Dates are UTC.",
+  "liveSources": {
+    "ocean": {
+      "provider": "NOAA NCEI OISST v2.1",
+      "template": "https://www.ncei.noaa.gov/data/sea-surface-temperature-optimum-interpolation/v2.1/access/avhrr/{YYYYMM}/oisst-avhrr-v02r01.{YYYYMMDD}_preliminary.nc",
+      "variables": [
+        "sst",
+        "anom"
+      ],
+      "validPackedRanges": [
+        [
+          -300,
+          4500
+        ],
+        [
+          -1200,
+          1200
+        ]
+      ],
+      "fill": -999,
+      "scale": 0.01,
+      "notes": "Preliminary fields can change. A later final file can differ."
+    },
+    "air": {
+      "provider": "ERA5 via Open-Meteo",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "docs": "https://open-meteo.com/en/docs/historical-weather-api",
+      "query": "Use the air.json source URL with a rolling 16-day window ending yesterday. Choose the latest UTC date with all 12 daily means. Historical queries are in normals.json."
+    }
+  }
+}
