@@ -74,7 +74,7 @@ let selected=-1,filterKind=-1,query='',hits=[]
 const tours={13:2,17:0,19:4,20:1,36:3,45:2,47:3,51:0}
 const extras={1:3,13:2,14:10,17:0,19:7,20:1,36:4,41:3,42:11,45:2,46:9,47:4,51:0}
 function neighbours(i){return i<41?inventory[i][4].map(j=>40+j):inventory.map((e,j)=>j<41&&e[4].includes(i-40)?j:-1).filter(j=>j>=0)}
-function item(i){return '<button class="row inv" onclick="entry('+i+')"><i style="background:'+ink[kind(i)]+'"></i>'+inventory[i][0]+'</button>'}
+function item(i){return '<button class="row inv" data-i="'+i+'" onclick="entry('+i+')"><i style="background:'+ink[kind(i)]+'"></i>'+inventory[i][0]+'</button>'}
 function match(i){return (page===1?i<41:i>=41)&&(filterKind<0||kind(i)===filterKind)&&[inventory[i][0],theme(i),inventory[i][3],kinds[kind(i)]].join(' ').toLowerCase().includes(query)}
 function listEntries(){
  let s='',lastGroup='',cnt=0
@@ -85,19 +85,19 @@ function listEntries(){
 }
 function browse(i){
  filterKind=-1;query=''
- fill('Two connected layers',i===1?'41 feedback loops':'25 tipping systems',(i===1?'<p>A feedback changes the warming that set it in motion. Choose a colour to filter the globe.</p>'+[0,1,2].map(j=>'<button class="row filter" onclick="filterKind=filterKind==='+j+'?-1:'+j+';listEntries()"><i style="background:'+ink[j]+'"></i>'+kinds[j]+'<span>'+[27,7,7][j]+'</span></button>').join(''):'<p>Beyond a threshold, change can sustain itself. Purple markers show potential tipping systems, from individual lakes to entire ice sheets.</p>')+'<p class="note">These layers overlap. Pins illustrate locations, including examples of global processes. The two inventories are open to revision.</p><input type="search" aria-label="Search this layer" placeholder="Search this layer" oninput="query=this.value.toLowerCase().trim();listEntries()"><small id="count"></small><div id="results"></div>'+link([i===1?11:12]))
+ fill('Two connected layers',i===1?'41 feedback loops':'25 tipping systems',(i===1?'<p>A feedback changes the warming that set it in motion. Choose a colour to filter the globe.</p>'+[0,1,2].map(j=>'<button class="row filter" onclick="filterKind=filterKind==='+j+'?-1:'+j+';listEntries()"><i style="background:'+ink[j]+'"></i>'+kinds[j]+'<span>'+[27,7,7][j]+'</span></button>').join(''):'<p>Beyond a threshold, change can sustain itself. Point at an area to see what else it can affect.</p>')+'<p class="note">These layers overlap. Pins illustrate locations, including examples of global processes. The two inventories are open to revision.</p><input type="search" aria-label="Search this layer" placeholder="Search this layer" oninput="query=this.value.toLowerCase().trim();listEntries()"><small id="count"></small><div id="results"></div>'+link([i===1?11:12]))
  listEntries()
 }
 function entry(i){
  let [n,a,b,d,s]=inventory[i],j=kind(i),ids=neighbours(i)
  page=i<41?1:2;selected=i;focusId=-1;seaMode=-1
  ;[...nav.children].forEach((e,k)=>e.classList.toggle('active',k===page))
- fill('',n,'<small style="color:'+ink[j]+'">'+kinds[j]+'</small><p>'+d+'</p>'+(i>=41?'<p class="note">Evidence for tipping dynamics<br>'+s+'. Confidence refers to the mechanism, not the chance of tipping this year.</p>':'')+(i in tours?trace(tours[i]):'')+(i in extras?row(i===51||i===17?'Compare Amazon canopy cover':'Explore '+nodes[extras[i]][0],'detail('+extras[i]+')',nodes[extras[i]][3]):'')+([36,47,48].includes(i)?row('Atlantic currents','ocean()','water'):'')+'<h3>'+(i<41?'Related tipping systems':'Related feedback loops')+'</h3><p class="note">Shared processes or exposure. A link alone does not imply a cascade.</p>'+ids.map(item).join('')+link([i<41?11:12]),true)
+ fill('',n,'<small style="color:'+ink[j]+'">'+kinds[j]+'</small><p>'+d+'</p>'+(i>=41?'<p class="note">Evidence for tipping dynamics<br>'+s+'. Confidence refers to the mechanism, not the chance of tipping this year.</p>':'')+(i>=41?linkSection(i):'')+(i in tours?trace(tours[i]):'')+(i in extras?row(i===51||i===17?'Compare Amazon canopy cover':'Explore '+nodes[extras[i]][0],'detail('+extras[i]+')',nodes[extras[i]][3]):'')+([36,47,48].includes(i)?row('Atlantic currents','ocean()','water'):'')+'<h3>'+(i<41?'Related tipping systems':'Related feedback loops')+'</h3><p class="note">Shared processes or exposure. A link alone does not imply a cascade.</p>'+ids.map(item).join('')+link([i<41?11:12]),true)
  fly(a,b,1.14)
 }
 function mapEntries(){
  hits=[]
- let indices=selected<0?inventory.map((_,i)=>i).filter(match):[selected,...neighbours(selected)]
+ let indices=selected<0?inventory.map((_,i)=>i).filter(match):selected>=41?[selected]:[selected,...neighbours(selected)]
  let mob=W<=760
  for(let i of indices){
  let [n,a,b]=inventory[i],v=point(a,b).applyMatrix4(mat)
@@ -108,7 +108,7 @@ function mapEntries(){
  if(x!==x0){ctx.strokeStyle=c;ctx.beginPath();ctx.moveTo(x0,y0);ctx.lineTo(x,y);ctx.stroke()}
  hits.push({x,y,i});dot(x,y,r+3,'#04101fce');dot(x,y,r,c)
  if(i===selected){ctx.beginPath();ctx.arc(x,y,r+7+4*Math.sin(clock/400),0,7);ctx.strokeStyle=c;ctx.lineWidth=2;ctx.stroke()}
- if(i===selected||i===hoverPin){
+ if(i===selected||i===hoverPin&&W<=760){
  ctx.font='bold 14px Arial';let w=ctx.measureText(n).width+20
  let left=clamp(x-w/2,4,W-w-4);ctx.fillStyle='#04101ff5';ctx.fillRect(left,y-52,w,29);ctx.fillStyle='white';ctx.fillText(n,left+10,y-32)
  }

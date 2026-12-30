@@ -39,14 +39,15 @@ function arc(a,b,c,h){
  for(let k=0;k<13;k++){let f=t-k*.004;if(f<0)break;let v=p.map((x,i)=>x*(1-f)**2+2*f*(1-f)*m[i]+q[i]*f*f);dot(...v,2.3-k*.14,k?c:'#fff')}}
  ctx.shadowBlur=0
 }
-const edges=[[1,3,'#ff9b57',.39],[0,0,'#70edac',0],[2,2,'#b7a1ff',0],[6,6,'#70edac',0],[8,8,'#b7a1ff',0],[7,7,'#ffca64',0],[10,10,'#ff9251',0]]
-function draw(){
+const edges=[[1,3,'#ff9b57',.39]]
+function draw(){scene();drawCaptions()}
+function scene(){
  let mob=W<=760
  X=opened&&!mob?W/2+Math.min(205,W*.20):W/2;Y=opened&&mob?H*.24+66:H/2+(mob?9:0);R=Math.max(35,Math.min((H-(mob?208:185))*.47,W*(mob&&opened?.32:mob?.435:opened?.24:.31)))*zoom
  ctx.clearRect(0,0,W,H);ctx.drawImage(stars,0,0);earth()
  mat.makeRotationX(lat*rad).multiply(new THREE.Matrix4().makeRotationY(-lon*rad))
- hits=[]
- if(page===7||page===0||[4,5,3].includes(focusId)||story===3||[36,47,48].includes(selected))drawSea()
+ hits=[];drawAreas()
+ if(page===7||page===0||[4,5,3].includes(focusId)||story===3||[36,47,48].includes(selected)||page===2&&focus()?.k===6)drawSea()
  if((page===1||page===2)&&story===-1&&focusId===-1||page===7){
  labelsArr.forEach(el=>el.style.visibility='hidden')
  if(page!==7)mapEntries()
@@ -54,8 +55,7 @@ function draw(){
  }
  let pts=nodes.map(n=>point(n[1],n[2]).applyMatrix4(mat)),visible=i=>pts[i].z>.035&&(i!==7||focusId===7||page===4||lon< -83)
  edges.forEach(([a,b,c,h])=>{if(!visible(a)||!visible(b))return
- if(a!==b)arc(pts[a],pts[b],c,h)
- else{let [x,y]=pos(pts[a]),r=R*.108;ctx.strokeStyle=c+'c0';ctx.lineWidth=1.5;ctx.beginPath();ctx.ellipse(x,y,r,r*.54,-.38,0,7);ctx.stroke();let t=clock/760;dot(x+r*(.93*Math.cos(t)+.2*Math.sin(t)),y+r*(-.37*Math.cos(t)+.5*Math.sin(t)),2.5,c)}
+ arc(pts[a],pts[b],c,h)
  })
  const occupied=[]
  pts.map((_,i)=>i).sort((a,b)=>a===focusId?-1:b===focusId?1:a-b).forEach(i=>{
@@ -111,7 +111,7 @@ function show(i){
  if(i===3)fill('Nine global processes',tabs[i],'<p>These boundaries describe a safe operating space for humanity. Crossing one increases risk without necessarily triggering an immediate tipping point.</p>'+boundaries.map(([n],j)=>row(n,'boundary('+j+')','bounds')).join('')+link([6]))
  if(i===4){fill('Complex adaptive systems',tabs[i],'<p>A warmer winter changes which insects survive. The insects change the forest. The forest changes how much carbon stays in the air.</p>'+trace(4)+'<h3>What might we be missing?</h3><p>Imagine a local insect emerging before its predator after a warm spring. Would more larvae survive and strip leaves from trees? This is a hypothesis. To test it, compare emergence dates, leaf loss and tree growth over several seasons.</p>'+link([5]));target(7,1.1)}
  if(i===5)fill('Browse the globe','Earth systems',nodes.map((_,j)=>place(j)).join(''))
- if(i===6)fill('Planetary Council','Earth Atlas','<p>Drag Earth to rotate it. Pick a label or use Earth systems to visit any location. Pause stops the moving signals and guided steps.</p><p>The atlas pairs 41 feedbacks from Ripple et al. with 25 categories from the 2025 report map. These are overlapping ways of looking at the Earth. Connections are illustrative. Arrows show the direction of ocean flow. Moving dots show the direction of a connection. Small rings mark local feedbacks. Locations are illustrative. Paths, speeds and sizes do not represent measured flows or forecasts.</p><h3>Research and credits</h3>'+link(refs.map((_,j)=>j))+'<p>NASA Blue Marble imagery via three-globe. Clouds and 3D calculations via Three.js.</p>')
+ if(i===6)fill('Planetary Council','Earth Atlas','<p>Drag Earth to rotate it. Pick a label or use Earth systems to visit any location. Pause stops the moving signals and guided steps.</p><p>The atlas pairs 41 feedbacks from Ripple et al. with 25 categories from the 2025 report map. These are overlapping ways of looking at the Earth. Connections are illustrative. Arrows show the direction of ocean flow. Moving dots show the direction of a connection.</p><p>Point at a system to light up its area and the places it can affect. Red links push towards tipping. Blue links can steady a system. Dotted links rest on very limited evidence. These come from the 2025 Global Tipping Points Report. Most areas use published maps. Some are generalised, as each page explains. Paths, speeds and sizes do not represent measured flows or forecasts.</p><h3>Research and credits</h3>'+link(refs.map((_,j)=>j))+'<p>NASA Blue Marble imagery via three-globe. Clouds and 3D calculations via Three.js.</p>')
 }
 function boundary(i){let [n,d,j]=boundaries[i];fill('',n,'<p>'+d+'</p>'+(j!=null?place(j):'')+link([6]),true);if(j!=null)target(j)}
 function detail(i){
