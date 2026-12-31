@@ -3,6 +3,642 @@
   "language": "en",
   "coordinates": "WGS 84. Locations are examples. Current paths use longitude, latitude.",
   "interpretation": "Related IDs are editorial cross-links, not predicted cascades. Confidence concerns tipping mechanisms at the stated scale. Inventories overlap.",
+  "areas": [
+    {
+      "id": "tipping-1",
+      "name": "Greenland ice sheet",
+      "lat": 72,
+      "lon": -42,
+      "maskIndex": 0,
+      "basis": "Mapped ice sheet",
+      "sourceId": "source-21"
+    },
+    {
+      "id": "tipping-2",
+      "name": "West Antarctic ice sheet",
+      "lat": -76,
+      "lon": -110,
+      "maskIndex": 1,
+      "basis": "Mapped coast and ice shelves. The inland divide is generalised",
+      "sourceId": "source-21"
+    },
+    {
+      "id": "tipping-3",
+      "name": "East Antarctic inland ice",
+      "lat": -80,
+      "lon": 78,
+      "maskIndex": 2,
+      "basis": "Mapped coast. The inland divide is generalised",
+      "sourceId": "source-21"
+    },
+    {
+      "id": "tipping-4",
+      "name": "East Antarctic marine basins",
+      "lat": -69,
+      "lon": 115,
+      "maskIndex": 3,
+      "basis": "Generalised from the main basins below sea level",
+      "sourceId": "source-21"
+    },
+    {
+      "id": "tipping-5",
+      "name": "Permafrost",
+      "lat": 68,
+      "lon": -135,
+      "maskIndex": 4,
+      "basis": "Mapped zones where permafrost underlies more than half the ground",
+      "sourceId": "source-19"
+    },
+    {
+      "id": "tipping-6",
+      "name": "Mountain glaciers",
+      "lat": 29,
+      "lon": 86,
+      "maskIndex": 5,
+      "basis": "Mapped glaciers, widened so small ones are visible",
+      "sourceId": "source-21"
+    },
+    {
+      "id": "tipping-7",
+      "name": "Atlantic overturning (AMOC)",
+      "lat": 50.8,
+      "lon": -35,
+      "maskIndex": 6,
+      "basis": "A corridor around the generalised current paths",
+      "sourceId": "source-14"
+    },
+    {
+      "id": "tipping-8",
+      "name": "North Atlantic Subpolar Gyre",
+      "lat": 57,
+      "lon": -45,
+      "maskIndex": 7,
+      "basis": "Generalised position of the gyre",
+      "sourceId": null
+    },
+    {
+      "id": "tipping-9",
+      "name": "Southern Ocean overturning",
+      "lat": -66,
+      "lon": 0,
+      "maskIndex": 8,
+      "basis": "Ocean south of 60°S",
+      "sourceId": "source-21"
+    },
+    {
+      "id": "tipping-10",
+      "name": "West African monsoon",
+      "lat": 13,
+      "lon": 0,
+      "maskIndex": 9,
+      "basis": "Generalised monsoon region",
+      "sourceId": null
+    },
+    {
+      "id": "tipping-11",
+      "name": "Tropical rainforests",
+      "lat": -5,
+      "lon": -61,
+      "maskIndex": 10,
+      "basis": "Mapped tropical moist broadleaf forests, before clearing",
+      "sourceId": "source-18"
+    },
+    {
+      "id": "tipping-12",
+      "name": "Tropical dry forests",
+      "lat": -7,
+      "lon": -40,
+      "maskIndex": 11,
+      "basis": "Mapped tropical dry broadleaf forests, before clearing",
+      "sourceId": "source-18"
+    },
+    {
+      "id": "tipping-13",
+      "name": "Boreal forests",
+      "lat": 55,
+      "lon": -108,
+      "maskIndex": 12,
+      "basis": "Mapped boreal forests, before clearing",
+      "sourceId": "source-18"
+    },
+    {
+      "id": "tipping-14",
+      "name": "Temperate forests",
+      "lat": 45,
+      "lon": 14,
+      "maskIndex": 13,
+      "basis": "Mapped temperate forests, before clearing",
+      "sourceId": "source-18"
+    },
+    {
+      "id": "tipping-15",
+      "name": "Arctic tundra",
+      "lat": 70,
+      "lon": 151,
+      "maskIndex": 14,
+      "basis": "Mapped Arctic tundra",
+      "sourceId": "source-18"
+    },
+    {
+      "id": "tipping-16",
+      "name": "Savannas and grasslands",
+      "lat": -14,
+      "lon": 28,
+      "maskIndex": 15,
+      "basis": "Mapped savannas and grasslands, before conversion",
+      "sourceId": "source-18"
+    },
+    {
+      "id": "tipping-17",
+      "name": "Drylands",
+      "lat": 18,
+      "lon": 10,
+      "maskIndex": 16,
+      "basis": "Mapped deserts and dry shrublands, plus the Sahel",
+      "sourceId": "source-18"
+    },
+    {
+      "id": "tipping-18",
+      "name": "Peat bogs",
+      "lat": 57,
+      "lon": -4,
+      "maskIndex": 17,
+      "basis": "Mapped zones that contain peat. Peat covers only part of many of them",
+      "sourceId": "source-20"
+    },
+    {
+      "id": "tipping-19",
+      "name": "Warm-water coral reefs",
+      "lat": -17,
+      "lon": 146,
+      "maskIndex": 18,
+      "basis": "Mapped reefs, widened to be visible",
+      "sourceId": "source-22"
+    },
+    {
+      "id": "tipping-20",
+      "name": "Mangrove forests",
+      "lat": 22,
+      "lon": 89,
+      "maskIndex": 19,
+      "basis": "Mapped mangroves, widened to be visible",
+      "sourceId": "source-18"
+    },
+    {
+      "id": "tipping-21",
+      "name": "Kelp forests",
+      "lat": 36,
+      "lon": -122,
+      "maskIndex": 20,
+      "basis": "Coasts where kelp grows. Generalised, not a survey",
+      "sourceId": null
+    },
+    {
+      "id": "tipping-22",
+      "name": "Seagrass meadows",
+      "lat": -25,
+      "lon": 113.5,
+      "maskIndex": 21,
+      "basis": "Coasts with major seagrass meadows. Generalised, not a survey",
+      "sourceId": null
+    },
+    {
+      "id": "tipping-23",
+      "name": "Freshwater lakes",
+      "lat": 41.8,
+      "lon": -82.5,
+      "maskIndex": 22,
+      "basis": "Large mapped lakes",
+      "sourceId": "source-21"
+    },
+    {
+      "id": "tipping-24",
+      "name": "Fisheries",
+      "lat": 47,
+      "lon": -51,
+      "maskIndex": 23,
+      "basis": "Shelf seas with major Atlantic cod stocks. Generalised",
+      "sourceId": "source-21"
+    },
+    {
+      "id": "tipping-25",
+      "name": "River deltas",
+      "lat": 30,
+      "lon": -90,
+      "maskIndex": 24,
+      "basis": "Approximate position of 24 large deltas",
+      "sourceId": null
+    },
+    {
+      "id": "component-1",
+      "name": "Arctic sea ice",
+      "lat": 84,
+      "lon": 0,
+      "maskIndex": 25,
+      "basis": "Generalised summer to winter extent",
+      "sourceId": null
+    },
+    {
+      "id": "component-2",
+      "name": "El Niño–Southern Oscillation",
+      "lat": 0,
+      "lon": -140,
+      "maskIndex": 26,
+      "basis": "Equatorial Pacific band. Generalised",
+      "sourceId": null
+    },
+    {
+      "id": "component-3",
+      "name": "Indian summer monsoon",
+      "lat": 22,
+      "lon": 79,
+      "maskIndex": 27,
+      "basis": "Generalised monsoon region",
+      "sourceId": "source-21"
+    }
+  ],
+  "interactionNotes": "Direction runs from sourceArea to targetArea. References cover the assessment as a whole. Review individual mechanisms against the original publications. A false veryLimitedEvidence flag does not imply high confidence.",
+  "interactions": [
+    {
+      "id": "link-1",
+      "sourceArea": "tipping-1",
+      "targetArea": "tipping-7",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "Meltwater freshens the North Atlantic, so less dense water sinks.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-2",
+      "sourceArea": "tipping-1",
+      "targetArea": "tipping-8",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "Meltwater can shut down winter mixing in the gyre.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-3",
+      "sourceArea": "tipping-1",
+      "targetArea": "tipping-2",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "Higher seas help lift Antarctic ice off its bed.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-4",
+      "sourceArea": "tipping-2",
+      "targetArea": "tipping-1",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "Higher seas can add stress where Greenland ice meets the ocean.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-5",
+      "sourceArea": "tipping-2",
+      "targetArea": "tipping-7",
+      "effect": "Can steady it",
+      "veryLimitedEvidence": true,
+      "mechanism": "Southern meltwater might offset part of an Atlantic slowdown.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-6",
+      "sourceArea": "tipping-2",
+      "targetArea": "tipping-9",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "Meltwater makes surface water lighter and slows its sinking.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-7",
+      "sourceArea": "tipping-9",
+      "targetArea": "tipping-2",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "Circulation shifts can bring warmer water under ice shelves.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-8",
+      "sourceArea": "tipping-9",
+      "targetArea": "tipping-4",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "Circulation shifts can bring warmer water under ice shelves.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-9",
+      "sourceArea": "tipping-8",
+      "targetArea": "tipping-7",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "Less deep mixing in the gyre can weaken the wider overturning.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-10",
+      "sourceArea": "tipping-8",
+      "targetArea": "tipping-1",
+      "effect": "Can steady it",
+      "veryLimitedEvidence": false,
+      "mechanism": "A stalled gyre cools the region around Greenland.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-11",
+      "sourceArea": "tipping-8",
+      "targetArea": "component-1",
+      "effect": "Can steady it",
+      "veryLimitedEvidence": true,
+      "mechanism": "Regional cooling can favour sea ice.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-12",
+      "sourceArea": "tipping-7",
+      "targetArea": "tipping-1",
+      "effect": "Can steady it",
+      "veryLimitedEvidence": false,
+      "mechanism": "Less heat moving north cools the air around Greenland.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-13",
+      "sourceArea": "tipping-7",
+      "targetArea": "component-1",
+      "effect": "Can steady it",
+      "veryLimitedEvidence": false,
+      "mechanism": "Less ocean heat reaches the Arctic.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-14",
+      "sourceArea": "tipping-7",
+      "targetArea": "tipping-2",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "Heat left in the south warms the Southern Ocean.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-15",
+      "sourceArea": "tipping-7",
+      "targetArea": "component-2",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "Shifted trade winds can strengthen El Niño swings. Models disagree on size.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-16",
+      "sourceArea": "tipping-7",
+      "targetArea": "tipping-10",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": true,
+      "mechanism": "Tropical rain shifts south, shortening the wet season.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-17",
+      "sourceArea": "tipping-7",
+      "targetArea": "component-3",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": true,
+      "mechanism": "Tropical rain shifts south, shortening the wet season.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-18",
+      "sourceArea": "tipping-7",
+      "targetArea": "tipping-11",
+      "effect": "Can steady it",
+      "veryLimitedEvidence": false,
+      "mechanism": "Southern Amazon: more rain could offset some drying.",
+      "targetBounds": {
+        "south": -20,
+        "north": -3,
+        "west": -80,
+        "east": -44
+      },
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-19",
+      "sourceArea": "tipping-7",
+      "targetArea": "tipping-11",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": true,
+      "mechanism": "Northern Amazon: less rain adds stress.",
+      "targetBounds": {
+        "south": -3,
+        "north": 9,
+        "west": -80,
+        "east": -49
+      },
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-20",
+      "sourceArea": "tipping-5",
+      "targetArea": "component-1",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": true,
+      "mechanism": "Thaw can let rivers carry more heat to the Arctic Ocean.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-21",
+      "sourceArea": "tipping-5",
+      "targetArea": "tipping-7",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": true,
+      "mechanism": "If thaw leaves the Arctic drier, less sea ice and weaker overturning could follow.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-22",
+      "sourceArea": "component-1",
+      "targetArea": "tipping-5",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "Open water warms nearby land and lets waves erode frozen coasts.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-23",
+      "sourceArea": "component-1",
+      "targetArea": "tipping-1",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": true,
+      "mechanism": "Open water adds regional warming, mostly near the coast.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-24",
+      "sourceArea": "component-1",
+      "targetArea": "tipping-7",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "Warmer, fresher Arctic water can spread to where deep water forms.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-25",
+      "sourceArea": "component-2",
+      "targetArea": "tipping-11",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "El Niño brings drought and heat to the Amazon.",
+      "targetBounds": {
+        "south": -20,
+        "north": 9,
+        "west": -80,
+        "east": -44
+      },
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-26",
+      "sourceArea": "component-2",
+      "targetArea": "tipping-19",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "El Niño adds marine heatwaves that bleach coral.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-27",
+      "sourceArea": "component-2",
+      "targetArea": "tipping-2",
+      "effect": "Pushes towards tipping",
+      "veryLimitedEvidence": false,
+      "mechanism": "El Niño is linked to surface melt and warmer water at the ice edge.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    },
+    {
+      "id": "link-28",
+      "sourceArea": "component-2",
+      "targetArea": "tipping-7",
+      "effect": "Unclear effect",
+      "veryLimitedEvidence": false,
+      "mechanism": "Effects on Atlantic winds and mixing compete.",
+      "targetBounds": null,
+      "assessmentSourceIds": [
+        "source-16",
+        "source-17"
+      ]
+    }
+  ],
   "sources": [
     {
       "id": "source-1",
@@ -78,6 +714,41 @@
       "id": "source-15",
       "title": "Further reading · Climate change feedbacks",
       "url": "https://en.wikipedia.org/wiki/Climate_change_feedbacks"
+    },
+    {
+      "id": "source-16",
+      "title": "Global Tipping Points Report 2025 · Interactions, Fig. 2.2.5",
+      "url": "https://publications.pik-potsdam.de/rest/items/item_34058_1/component/file_34080/content#page=27"
+    },
+    {
+      "id": "source-17",
+      "title": "Wunderling et al. (2024) · Tipping point interactions",
+      "url": "https://esd.copernicus.org/articles/15/41/2024/"
+    },
+    {
+      "id": "source-18",
+      "title": "RESOLVE Ecoregions 2017 · CC BY 4.0",
+      "url": "https://ecoregions.appspot.com/"
+    },
+    {
+      "id": "source-19",
+      "title": "Obu et al. (2018) · Permafrost zones · CC BY 3.0",
+      "url": "https://doi.org/10.1594/PANGAEA.888600"
+    },
+    {
+      "id": "source-20",
+      "title": "Xu et al. (2017) · PEATMAP · CC BY 4.0",
+      "url": "https://archive.researchdata.leeds.ac.uk/251/"
+    },
+    {
+      "id": "source-21",
+      "title": "Natural Earth · Ice, lakes and seabed",
+      "url": "https://www.naturalearthdata.com/"
+    },
+    {
+      "id": "source-22",
+      "title": "WRI Reefs at Risk Revisited · IMaRS/USF, IRD, UNEP-WCMC, WorldFish",
+      "url": "https://www.wri.org/data/reefs-risk-revisited"
     }
   ],
   "entries": [
@@ -1273,6 +1944,13 @@
   "locations": [
     {
       "id": "site-1",
+      "areaId": "tipping-11",
+      "bounds": {
+        "south": -20,
+        "north": 9,
+        "west": -80,
+        "east": -44
+      },
       "name": "Amazon rainforest",
       "lat": -5,
       "lon": -61,
@@ -1286,6 +1964,13 @@
     },
     {
       "id": "site-2",
+      "areaId": "tipping-13",
+      "bounds": {
+        "south": 40,
+        "north": 72,
+        "west": -170,
+        "east": -50
+      },
       "name": "Boreal wildfires",
       "lat": 54,
       "lon": -105,
@@ -1298,6 +1983,13 @@
     },
     {
       "id": "site-3",
+      "areaId": "tipping-5",
+      "bounds": {
+        "south": 50,
+        "north": 84,
+        "west": -170,
+        "east": -50
+      },
       "name": "Permafrost",
       "lat": 68,
       "lon": -135,
@@ -1310,6 +2002,8 @@
     },
     {
       "id": "site-4",
+      "areaId": "tipping-1",
+      "bounds": null,
       "name": "Greenland ice sheet",
       "lat": 70,
       "lon": -41,
@@ -1323,6 +2017,8 @@
     },
     {
       "id": "site-5",
+      "areaId": "tipping-7",
+      "bounds": null,
       "name": "AMOC",
       "lat": 50.8,
       "lon": -35,
@@ -1335,6 +2031,13 @@
     },
     {
       "id": "site-6",
+      "areaId": "tipping-7",
+      "bounds": {
+        "south": 23,
+        "north": 42,
+        "west": -82,
+        "east": -47
+      },
       "name": "Gulf Stream",
       "lat": 33.6,
       "lon": -76,
@@ -1347,6 +2050,13 @@
     },
     {
       "id": "site-7",
+      "areaId": "tipping-11",
+      "bounds": {
+        "south": -9,
+        "north": 7,
+        "west": 7,
+        "east": 32
+      },
       "name": "Congo Basin",
       "lat": -2,
       "lon": 19,
@@ -1359,6 +2069,13 @@
     },
     {
       "id": "site-8",
+      "areaId": "tipping-14",
+      "bounds": {
+        "south": 47,
+        "north": 60,
+        "west": -133,
+        "east": -114
+      },
       "name": "Mountain pine beetle",
       "lat": 53,
       "lon": -124,
@@ -1371,6 +2088,13 @@
     },
     {
       "id": "site-9",
+      "areaId": "tipping-5",
+      "bounds": {
+        "south": 45,
+        "north": 80,
+        "west": 55,
+        "east": 180
+      },
       "name": "Siberian permafrost",
       "lat": 67,
       "lon": 128,
@@ -1383,6 +2107,13 @@
     },
     {
       "id": "site-10",
+      "areaId": "tipping-6",
+      "bounds": {
+        "south": 26,
+        "north": 38,
+        "west": 67,
+        "east": 105
+      },
       "name": "Himalayan glaciers",
       "lat": 29,
       "lon": 86,
@@ -1395,6 +2126,13 @@
     },
     {
       "id": "site-11",
+      "areaId": "tipping-18",
+      "bounds": {
+        "south": -11,
+        "north": 8,
+        "west": 94,
+        "east": 155
+      },
       "name": "Indonesian peat fires",
       "lat": -1,
       "lon": 113,
@@ -1407,6 +2145,8 @@
     },
     {
       "id": "site-12",
+      "areaId": "tipping-2",
+      "bounds": null,
       "name": "Antarctic ice",
       "lat": -76,
       "lon": -105,

@@ -1,14 +1,16 @@
 {
   "version": 1,
   "format": "application/json",
-  "published": "2026-12-30",
+  "published": "2026-12-31",
   "paths": "Resolve relative to this manifest",
+  "reviewGuide": "../llms.txt",
+  "contributions": "https://github.com/PlanetaryCouncil/tippingpoints/issues/new/choose",
   "files": [
     {
       "id": "atlas",
       "path": "atlas.json",
-      "sha256": "f3b2305d2ffbcfa33cf5e1934bba0ef2ded5ee6d1824d6b324f613b1f95ba7f5",
-      "bytes": 67597
+      "sha256": "0af6ccd43062a82d41f48eb3f0cdee8584fe80e491173b1e61422d3dcb65272e",
+      "bytes": 87191
     },
     {
       "id": "air",

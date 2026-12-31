@@ -64,7 +64,7 @@ function downloadWeather(){
 function renderSample(){
  if(!$('#sample')||!picked||!obs[mode])return
  const sea=mode==='ocean',d=obs[mode],i=picked.index,p=sea?{temperature:d.temperature[i],anomaly:d.anomaly[i]}:d.points[i]
- $('#sample').innerHTML='<strong>'+(sea?'Cell centre '+(89.5-Math.floor(i/360))+'°, '+(i%360-179.5)+'°':p.name)+'</strong><br>'+pretty(p.temperature,false)+' · '+pretty(p.anomaly)+' anomaly'+(sea?'':'<br>Normal '+pretty(p.normal,false))
+ $('#sample').innerHTML='<strong>'+(sea?'Cell centre '+(89.5-Math.floor(i/360))+'°, '+(i%360-179.5)+'°':p.name)+'</strong><br>'+pretty(p.temperature,false)+' · '+pretty(p.anomaly)+' anomaly'+(sea?'':'<br>Normal '+pretty(p.normal,false))+reviewLink((sea?'ocean-cell-'+i:p.id)+' · '+d.date,sea?'Sea surface temperature':'Air temperature')
 }
 function pickAir(i){picked={index:i};renderSample()}
 function drawWeather(){

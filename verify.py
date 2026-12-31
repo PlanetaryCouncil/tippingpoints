@@ -40,3 +40,23 @@ if len(sys.argv)>1:
             np.testing.assert_allclose(expected,np.array(ocean[k],dtype=float),equal_nan=True)
             print(k,expected[64*360+129])
     print('All 64,800 cells match NOAA after aggregation')
+
+areas={a['id']:a for a in atlas['areas']}
+assert len(areas)==28 and all(a['sourceId'] is None or a['sourceId'] in sources for a in areas.values())
+assert {a['maskIndex'] for a in areas.values()}==set(range(len(areas)))
+assert all(site['areaId'] in areas for site in atlas['locations'])
+links=atlas['interactions']
+assert len({e['id'] for e in links})==len(links)
+for e in links:
+    assert e['sourceArea'] in areas and e['targetArea'] in areas
+    assert e['sourceArea']!=e['targetArea'] and e['mechanism'].strip()
+    assert set(e['assessmentSourceIds'])<=sources
+    assert isinstance(e['veryLimitedEvidence'],bool)
+    assert e['effect'] in ['Pushes towards tipping','Can steady it','Unclear effect']
+    b=e['targetBounds']
+    if b:
+        assert -90<=b['south']<b['north']<=90
+        assert -180<=b['west']<b['east']<=180
+html=Path('index.html').read_text()
+assert html.startswith('<!--\n'+Path('llms.txt').read_text()+'-->\n<!doctype html>')
+print(f"Verified {len(areas)} area definitions, {len(links)} directional links and reviewer guide")

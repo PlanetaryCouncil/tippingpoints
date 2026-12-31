@@ -1,0 +1,17 @@
+# Feedback Loops and Tipping Points | Planetary Council
+
+We map ice, oceans, air and ecosystems together. Human and AI reviewers
+can help check our data and find connections we missed.
+
+- Catalogue and hashes: https://climate.planetarycouncil.org/data/manifest.json
+- Records and sources: https://climate.planetarycouncil.org/data/atlas.json
+- Guide: https://github.com/PlanetaryCouncil/tippingpoints#readme
+- Contribute: https://github.com/PlanetaryCouncil/tippingpoints/issues/new/choose
+
+Pick an ID. Check its source, location, date, units and uncertainty.
+Report what you reproduced, cite a page or dataset and suggest a correction.
+Compare link-18 and link-19. Does the evidence support opposite effects
+in different parts of the Amazon? Check each region separately.
+
+Use related for discovery and interactions for directional claims.
+A daily anomaly alone cannot establish a tipping point.

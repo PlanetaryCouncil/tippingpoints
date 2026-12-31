@@ -92,7 +92,7 @@ function entry(i){
  let [n,a,b,d,s]=inventory[i],j=kind(i),ids=neighbours(i)
  page=i<41?1:2;selected=i;focusId=-1;seaMode=-1
  ;[...nav.children].forEach((e,k)=>e.classList.toggle('active',k===page))
- fill('',n,'<small style="color:'+ink[j]+'">'+kinds[j]+'</small><p>'+d+'</p>'+(i>=41?'<p class="note">Evidence for tipping dynamics<br>'+s+'. Confidence refers to the mechanism, not the chance of tipping this year.</p>':'')+(i>=41?linkSection(i):'')+(i in tours?trace(tours[i]):'')+(i in extras?row(i===51||i===17?'Compare Amazon canopy cover':'Explore '+nodes[extras[i]][0],'detail('+extras[i]+')',nodes[extras[i]][3]):'')+([36,47,48].includes(i)?row('Atlantic currents','ocean()','water'):'')+'<h3>'+(i<41?'Related tipping systems':'Related feedback loops')+'</h3><p class="note">Shared processes or exposure. A link alone does not imply a cascade.</p>'+ids.map(item).join('')+link([i<41?11:12]),true)
+ fill('',n,'<small style="color:'+ink[j]+'">'+kinds[j]+'</small><p>'+d+'</p>'+(i>=41?'<p class="note">Evidence for tipping dynamics<br>'+s+'. Confidence refers to the mechanism, not the chance of tipping this year.</p>':'')+(i>=41?linkSection(i):'')+(i in tours?trace(tours[i]):'')+(i in extras?row(i===51||i===17?'Compare Amazon canopy cover':'Explore '+nodes[extras[i]][0],'detail('+extras[i]+')',nodes[extras[i]][3]):'')+([36,47,48].includes(i)?row('Atlantic currents','ocean()','water'):'')+'<h3>'+(i<41?'Related tipping systems':'Related feedback loops')+'</h3><p class="note">Shared processes or exposure. A link alone does not imply a cascade.</p>'+ids.map(item).join('')+link([i<41?11:12])+reviewLink(i<41?'feedback-'+(i+1):'tipping-'+(i-40),n),true)
  fly(a,b,1.14)
 }
 function mapEntries(){

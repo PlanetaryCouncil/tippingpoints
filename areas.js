@@ -229,7 +229,7 @@ function tipMove(){
 // Section added to each tipping system page
 function linkSection(i){
  let k=i-41,out=outgoing(k),inn=incoming(k),near=shared(k)
- let li=(e,j)=>'<div class="fx" style="--c:'+signInk[e[2]]+'"><strong>'+(e[1]===10&&e[5]?areaName(e[0]===k?10:j).replace('Tropical rainforests','Amazon rainforest'):areaName(j))+'</strong><small>'+signText[e[2]]+(e[3]?' · very limited evidence':'')+'</small><p>'+e[4]+'</p></div>'
+ let li=(e,j)=>'<div class="fx" style="--c:'+signInk[e[2]]+'"><strong>'+(e[1]===10&&e[5]?areaName(e[0]===k?10:j).replace('Tropical rainforests','Amazon rainforest'):areaName(j))+'</strong><small>'+signText[e[2]]+(e[3]?' · very limited evidence':'')+'</small><p>'+e[4]+'</p>'+reviewLink('link-'+(influence.indexOf(e)+1),areaName(e[0])+' to '+(e[5]===S_AM?'Southern Amazon':e[5]===N_AM?'Northern Amazon':areaName(e[1])))+'</div>'
  let [text,ref]=areaSource[k]
  return (out.length?'<h3>If it tips, it can affect</h3>'+out.map(e=>li(e,e[1])).join(''):'')+(inn.length?'<h3>What can affect it</h3>'+inn.map(e=>li(e,e[0])).join(''):'')+
  (out.length||inn.length?link([15,16]):'<h3>Links to other systems</h3><p class="note">The 2025 report assesses no direct link for this system.'+(near.length?' Outlined on the globe are areas that share the most feedback loops with it: '+near.map(v=>areaName(v[1])).join(', ')+'. Sharing a loop does not mean one can tip the other.':'')+'</p>')+
