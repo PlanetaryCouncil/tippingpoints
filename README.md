@@ -1,8 +1,10 @@
-# Earth Atlas
+# Feedback Loops and Tipping Points
 
-[Explore the globe](https://planetarycouncil.github.io/tippingpoints/)
+[Explore the globe](https://climate.planetarycouncil.org/)
 
 Open **Weather & JSON** to view sea surface temperatures across the globe or daily mean air temperatures at 12 sites. Select **Keep layer on globe** to compare observations with the atlas. Atlantic current arrows are a schematic. A single day's anomaly does not measure distance to a tipping point.
+
+Point at a tipping system to light up its area and the systems it can affect. Links and mechanisms are in `areas.js`, from the Global Tipping Points Report 2025 and Wunderling et al. (2024). Area outlines are in `regions.js`, built by `tools/build_regions.py`.
 
 ## Machine access
 
