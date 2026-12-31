@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "dataset": "ERA5 via Open-Meteo",
+  "variable": "Daily mean 2 m air temperature, UTC",
+  "date": "2026-12-24",
+  "units": "degC",
+  "reference": "1991-2020",
+  "method": "Daily mean minus the mean for the same UTC calendar day, nearest model cell, no elevation correction.",
+  "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-5,54,68,70,50.8,33.6,-2,53,67,29,-1,-76&longitude=-61,-105,-135,-41,-35,-76,19,-124,128,86,113,-105&start_date=2026-12-14&end_date=2026-12-29&daily=temperature_2m_mean&models=era5&cell_selection=nearest&elevation=nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan,nan&timezone=GMT",
+  "normals": "normals.json",
+  "points": [
+    {
+      "id": "site-1",
+      "name": "Amazon rainforest",
+      "lat": -5,
+      "lon": -61,
+      "gridLat": -5,
+      "gridLon": -61,
+      "temperature": 27.8,
+      "normal": 25.9,
+      "anomaly": 1.9
+    },
+    {
+      "id": "site-2",
+      "name": "Boreal wildfires",
+      "lat": 54,
+      "lon": -105,
+      "gridLat": 54,
+      "gridLon": -105,
+      "temperature": -20.9,
+      "normal": -14.73,
+      "anomaly": -6.17
+    },
+    {
+      "id": "site-3",
+      "name": "Permafrost",
+      "lat": 68,
+      "lon": -135,
+      "gridLat": 68,
+      "gridLon": -135,
+      "temperature": -23.3,
+      "normal": -22.547,
+      "anomaly": -0.753
+    },
+    {
+      "id": "site-4",
+      "name": "Greenland ice sheet",
+      "lat": 70,
+      "lon": -41,
+      "gridLat": 70,
+      "gridLon": -41,
+      "temperature": -40.7,
+      "normal": -32.29,
+      "anomaly": -8.41
+    },
+    {
+      "id": "site-5",
+      "name": "AMOC",
+      "lat": 50.8,
+      "lon": -35,
+      "gridLat": 50.75,
+      "gridLon": -35,
+      "temperature": 4.2,
+      "normal": 7.093,
+      "anomaly": -2.893
+    },
+    {
+      "id": "site-6",
+      "name": "Gulf Stream",
+      "lat": 33.6,
+      "lon": -76,
+      "gridLat": 33.5,
+      "gridLon": -76,
+      "temperature": 23.7,
+      "normal": 18.457,
+      "anomaly": 5.243
+    },
+    {
+      "id": "site-7",
+      "name": "Congo Basin",
+      "lat": -2,
+      "lon": 19,
+      "gridLat": -2,
+      "gridLon": 19,
+      "temperature": 26.1,
+      "normal": 25.473,
+      "anomaly": 0.627
+    },
+    {
+      "id": "site-8",
+      "name": "Mountain pine beetle",
+      "lat": 53,
+      "lon": -124,
+      "gridLat": 53,
+      "gridLon": -124,
+      "temperature": -3.7,
+      "normal": -5.917,
+      "anomaly": 2.217
+    },
+    {
+      "id": "site-9",
+      "name": "Siberian permafrost",
+      "lat": 67,
+      "lon": 128,
+      "gridLat": 67,
+      "gridLon": 128,
+      "temperature": -30.1,
+      "normal": -31.02,
+      "anomaly": 0.92
+    },
+    {
+      "id": "site-10",
+      "name": "Himalayan glaciers",
+      "lat": 29,
+      "lon": 86,
+      "gridLat": 29,
+      "gridLon": 86,
+      "temperature": -12.3,
+      "normal": -12.887,
+      "anomaly": 0.587
+    },
+    {
+      "id": "site-11",
+      "name": "Indonesian peat fires",
+      "lat": -1,
+      "lon": 113,
+      "gridLat": -1,
+      "gridLon": 113,
+      "temperature": 28,
+      "normal": 25.947,
+      "anomaly": 2.053
+    },
+    {
+      "id": "site-12",
+      "name": "Antarctic ice",
+      "lat": -76,
+      "lon": -105,
+      "gridLat": -76,
+      "gridLon": -105,
+      "temperature": -9.4,
+      "normal": -9.957,
+      "anomaly": 0.557
+    }
+  ]
+}

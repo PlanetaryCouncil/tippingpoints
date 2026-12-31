@@ -110,6 +110,8 @@ function linksOf(f){
 }
 function resting(){
  if(page===2)return inventory.slice(41).map((_,k)=>k).filter(k=>match(k+41)).map(k=>[k,tint(k),.16,.5])
+ // A measured ocean layer keeps its own colours until an area is in focus
+ if(mode==='ocean'&&page!==2)return []
  if(page===0||page===5)return nodes.map((n,i)=>i===5?null:[nodeArea[i][0],colors[n[3]],i===4?.1:.26,i===4?.2:.75,nodeArea[i][1]]).filter(Boolean)
  return []
 }
